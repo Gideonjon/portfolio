@@ -3,12 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gideon Jones · Mobile developer &amp; community builder</title>
-<meta name="description" content="Gideon Jones is a mobile engineer building iOS, Android and Flutter products for payments, crypto and commerce, and a community builder growing student developer communities across Nigeria.">
-<meta property="og:title" content="Gideon Jones · Mobile developer & community builder">
-<meta property="og:description" content="iOS, Android and Flutter apps for payments, crypto and commerce. VP International Affairs at NACOS National and Mobile Lead at GDG on Campus UniUyo.">
-<meta property="og:image" content="gallery/web/7.jpg">
-<meta name="theme-color" content="#F6F7F9">
+<!-- SITE URL: if you use a custom domain, replace https://gideonjon.github.io/portfolio/ here, in robots.txt and in sitemap.xml -->
+<title>Gideon Jones | Mobile Engineer &amp; Community Builder</title>
+<meta name="description" content="Nigerian mobile engineer building iOS, Android and Flutter apps for payments, crypto and commerce. Community builder at NACOS National and GDG. Open to work.">
+<meta name="author" content="Gideon Jeremiah Jones">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://gideonjon.github.io/portfolio/">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Gideon Jones">
+<meta property="og:url" content="https://gideonjon.github.io/portfolio/">
+<meta property="og:title" content="Gideon Jones · Mobile developer &amp; community builder">
+<meta property="og:description" content="iOS, Android and Flutter apps for payments, crypto and commerce: Kontena, Potfolio, Oja POS and more. VP International Affairs at NACOS National. Open to work.">
+<meta property="og:image" content="https://gideonjon.github.io/portfolio/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gideon Jones, mobile developer and community builder">
+<meta property="og:locale" content="en_NG">
+<meta property="profile:first_name" content="Gideon">
+<meta property="profile:last_name" content="Jones">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@gideonjones_">
+<meta name="twitter:creator" content="@gideonjones_">
+<meta name="twitter:title" content="Gideon Jones · Mobile developer &amp; community builder">
+<meta name="twitter:description" content="iOS, Android and Flutter apps for payments, crypto and commerce. Community builder at NACOS National and GDG on Campus. Open to work.">
+<meta name="twitter:image" content="https://gideonjon.github.io/portfolio/og-image.jpg">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfilePage",
+  "url":"https://gideonjon.github.io/portfolio/",
+  "mainEntity":{
+    "@type":"Person",
+    "name":"Gideon Jones",
+    "alternateName":"Gideon Jeremiah Jones",
+    "jobTitle":"Mobile Engineer",
+    "description":"Mobile engineer building iOS, Android and Flutter apps for payments, crypto and commerce, and a student developer community builder in Nigeria.",
+    "url":"https://gideonjon.github.io/portfolio/",
+    "image":"https://gideonjon.github.io/portfolio/gallery/web/8.jpg",
+    "email":"mailto:gideonjones63@gmail.com",
+    "nationality":"Nigeria",
+    "sameAs":["https://github.com/Gideonjon","https://x.com/gideonjones_","https://www.shipporlabs.space/"],
+    "knowsAbout":["iOS development","Android development","Flutter","Swift","SwiftUI","Kotlin","Jetpack Compose","React Native","Fintech","Web3","Stellar","Solana","NEAR","Base","Bitcoin Lightning","Developer community building"],
+    "memberOf":[
+      {"@type":"Organization","name":"NACOS National (National Association of Computing Students)","roleName":"Vice President, International Affairs"},
+      {"@type":"Organization","name":"GDG on Campus, University of Uyo","roleName":"Mobile Developer Lead"}
+    ],
+    "founder":{"@type":"Organization","name":"Shippor Labs","url":"https://www.shipporlabs.space/"},
+    "award":["1st place, Umi Hackathon","3rd place, Umi Hackathon"]
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
@@ -64,7 +117,8 @@ a{color:inherit}
 
 /* ---------- hero: the switch is the headline ---------- */
 .hero{padding-block:72px 40px}
-.hello{margin:0;font-size:18px;color:var(--muted)}
+.hello{margin:0;font:400 18px/1.6 var(--body);color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hello b{color:var(--ink);font-weight:600}
 .status{display:inline-flex;align-items:center;gap:8px;margin-left:10px;font-size:14px;color:var(--accent);font-weight:500}
 .status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
@@ -198,7 +252,7 @@ footer a{color:var(--muted)}
 
 <main id="top">
   <header class="wrap hero">
-    <p class="hello">Hi, I'm <b>Gideon Jones</b><span class="status">Open to work</span></p>
+    <h1 class="hello">Hi, I'm <b>Gideon Jones</b><span class="sr">, mobile engineer and community builder</span><span class="status">Open to work</span></h1>
 
     <div class="views" role="tablist" aria-label="Choose a view of my work">
       <button class="view-tab" role="tab" id="tab-mobile" aria-controls="panel-mobile" aria-selected="true" data-view="mobile">Mobile developer</button>
@@ -433,7 +487,7 @@ footer a{color:var(--muted)}
 
     <section>
       <div class="feature">
-        <figure><img src="gallery/web/2.jpg" alt="Gideon speaking to a room of students at a GDG on Campus event, University of Uyo" loading="lazy"></figure>
+        <figure><img src="gallery/web/2.jpg" width="1080" height="720" alt="Gideon speaking to a room of students at a GDG on Campus event, University of Uyo" loading="lazy"></figure>
         <blockquote>From campus workshops in Uyo to a national hackathon, I run sessions where students leave with something they built.<cite>GDG on Campus, University of Uyo</cite></blockquote>
       </div>
     </section>
@@ -501,16 +555,16 @@ footer a{color:var(--muted)}
     <section id="gallery">
       <div class="sec-head"><h2>From the room</h2><p>Conventions, workshops and panels. Tap a photo to enlarge it.</p></div>
       <div class="gallery" id="gallery-grid">
-        <button class="b" type="button"><img src="gallery/web/7.jpg" alt="At the NACOS National 2026 convention" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/8.jpg" alt="Speaking as a special guest" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/13.jpg" alt="Answering questions on a workshop panel" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/6.jpg" alt="Group photo at a developer event" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/12.jpg" alt="On a panel at a media and public relations workshop" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/11.jpg" alt="Addressing attendees as a special guest" loading="lazy"></button>
-        <button type="button"><img src="gallery/web/1.jpg" alt="Students at the NACOS convention" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/3.jpg" alt="Speaking at a GDG on Campus event, University of Uyo" loading="lazy"></button>
-        <button type="button"><img src="gallery/web/5.jpg" alt="A conversation with fellow builders" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/9.jpg" alt="In the audience at a student event" loading="lazy"></button>
+        <button class="b" type="button"><img src="gallery/web/7.jpg" width="1600" height="1034" alt="At the NACOS National 2026 convention" loading="lazy"></button>
+        <button class="t" type="button"><img src="gallery/web/8.jpg" width="1280" height="1600" alt="Speaking as a special guest" loading="lazy"></button>
+        <button class="t" type="button"><img src="gallery/web/13.jpg" width="1280" height="1600" alt="Answering questions on a workshop panel" loading="lazy"></button>
+        <button class="w" type="button"><img src="gallery/web/6.jpg" width="1600" height="1200" alt="Group photo at a developer event" loading="lazy"></button>
+        <button class="w" type="button"><img src="gallery/web/12.jpg" width="1600" height="1067" alt="On a panel at a media and public relations workshop" loading="lazy"></button>
+        <button class="t" type="button"><img src="gallery/web/11.jpg" width="1280" height="1600" alt="Addressing attendees as a special guest" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/1.jpg" width="1600" height="1067" alt="Students at the NACOS convention" loading="lazy"></button>
+        <button class="w" type="button"><img src="gallery/web/3.jpg" width="1080" height="720" alt="Speaking at a GDG on Campus event, University of Uyo" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/5.jpg" width="1600" height="1200" alt="A conversation with fellow builders" loading="lazy"></button>
+        <button class="w" type="button"><img src="gallery/web/9.jpg" width="1600" height="1121" alt="In the audience at a student event" loading="lazy"></button>
       </div>
     </section>
   </div>
@@ -576,6 +630,7 @@ footer a{color:var(--muted)}
     });
     document.querySelectorAll('[data-for]').forEach(function(el){el.hidden=el.dataset.for!==v;});
     mini.textContent=v==='mobile'?'See community work':'See mobile work';
+    document.title=v==='mobile'?'Gideon Jones | Mobile Engineer & Community Builder':'Gideon Jones | Community Builder, NACOS National & GDG on Campus';
     if(opts.push!==false){
       var u=new URL(location.href);
       if(v==='community')u.searchParams.set('view','community');else u.searchParams.delete('view');

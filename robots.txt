@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gideonjon.github.io/portfolio/sitemap.xml
