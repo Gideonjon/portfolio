@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- SITE URL: site URL is also set in robots.txt and sitemap.xml -->
 <title>Gideon Jones | Mobile Engineer &amp; Community Builder</title>
-<meta name="description" content="Nigerian mobile engineer building iOS, Android and Flutter apps for payments, crypto and commerce. Community builder at NACOS National and GDG. Open to work.">
+<meta name="description" content="Mobile engineer, Android & iOS, with 5+ years shipping fintech and Web3 apps. Community builder at NACOS National and GDG on Campus. Open to work.">
 <meta name="author" content="Gideon Jeremiah Jones">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://gideonjones.cv/">
@@ -33,8 +33,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0d1117">
 
 <script type="application/ld+json">
 {
@@ -48,7 +47,7 @@
     "jobTitle":"Mobile Engineer",
     "description":"Mobile engineer building iOS, Android and Flutter apps for payments, crypto and commerce, and a student developer community builder in Nigeria.",
     "url":"https://gideonjones.cv/",
-    "image":"https://gideonjones.cv/gallery/web/8.jpg",
+    "image":"https://gideonjones.cv/brand/avatar-640.jpg",
     "email":"mailto:gideonjones63@gmail.com",
     "nationality":"Nigeria",
     "sameAs":["https://github.com/Gideonjon","https://x.com/gideonjones_","https://www.shipporlabs.space/"],
@@ -62,629 +61,642 @@
   }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="preconnect" href="https://s.wordpress.com">
+<link rel="preload" as="image" href="brand/avatar-256.jpg">
 <style>
-/* ---------- tokens ---------- */
+/* GitHub dark, same palette as github.com/Gideonjon */
 :root{
-  --paper:#F6F7F9; --surface:#FFFFFF; --ink:#14161A; --muted:#5D636E; --faint:#9097A3; --line:#E2E5EA;
-  --mobile:#2747D9; --community:#0E7F5C;
-  --accent:var(--mobile);
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  --body:"Public Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --ease:cubic-bezier(.2,.7,.1,1);
-  --wrap:1080px;
+  --bg:#0d1117; --bg2:#010409; --card:#161b22; --card2:#1c2128; --line:#30363d; --line2:#21262d;
+  --ink:#e6edf3; --text:#c9d1d9; --muted:#7d8590; --green:#3fb950; --green2:#238636; --blue:#2f81f7; --purple:#a371f7; --sun:#d29922;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --ease:cubic-bezier(.2,.7,.1,1); --wrap:1180px;
+  color-scheme:dark;
 }
-:root[data-theme="dark"]{
-  --paper:#101215; --surface:#171A1F; --ink:#ECEEF1; --muted:#9AA1AC; --faint:#666D78; --line:#262A31;
-  --mobile:#8197FF; --community:#3CC79A; color-scheme:dark;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --paper:#101215; --surface:#171A1F; --ink:#ECEEF1; --muted:#9AA1AC; --faint:#666D78; --line:#262A31;
-    --mobile:#8197FF; --community:#3CC79A; color-scheme:dark;
-  }
-}
-body[data-view="community"]{--accent:var(--community)}
-
-/* ---------- base ---------- */
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
-[hidden]{display:none!important}
-::selection{background:var(--accent);color:var(--paper)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px}
-
-/* ---------- top bar ---------- */
-.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
-.bar.scrolled{border-color:var(--line)}
-.bar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.name{font:600 18px/1 var(--display);letter-spacing:-.01em;text-decoration:none}
-.bar-actions{display:flex;align-items:center;gap:8px}
-.mini-switch{display:none;font:500 14px var(--body);color:var(--muted);background:none;border:1px solid var(--line);border-radius:99px;padding:7px 14px;cursor:pointer}
-.mini-switch:hover{color:var(--ink);border-color:var(--faint)}
-.bar.scrolled .mini-switch{display:inline-block}
-.icon-btn{width:38px;height:38px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--muted);display:grid;place-items:center;cursor:pointer}
-.icon-btn:hover{color:var(--ink);border-color:var(--faint)}
-.icon-btn svg{width:17px;height:17px}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--body);text-decoration:none;background:var(--ink);color:var(--paper);border:0;border-radius:99px;padding:10px 18px;cursor:pointer;transition:background .3s}
-.btn:hover{background:var(--accent)}
-
-/* ---------- hero: the switch is the headline ---------- */
-.hero{padding-block:72px 40px}
-.hello{margin:0;font:400 18px/1.6 var(--body);color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hello b{color:var(--ink);font-weight:600}
-.status{display:inline-flex;align-items:center;gap:8px;margin-left:10px;font-size:14px;color:var(--accent);font-weight:500}
-.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-.views{display:flex;flex-direction:column;align-items:flex-start;margin:18px 0 0}
-.view-tab{all:unset;cursor:pointer;font:800 clamp(44px,9.4vw,112px)/.98 var(--display);letter-spacing:-.045em;font-variation-settings:"opsz" 96;
-  color:transparent;-webkit-text-stroke:1.5px var(--faint);transition:color .45s var(--ease),-webkit-text-stroke-color .45s var(--ease),transform .45s var(--ease);padding-block:2px}
-.view-tab:hover{-webkit-text-stroke-color:var(--ink)}
-.view-tab[aria-selected="true"]{color:var(--accent);-webkit-text-stroke-color:transparent}
-.view-tab:focus-visible{outline-offset:6px}
-.view-hint{margin:14px 0 0;font-size:14px;color:var(--faint)}
-.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;margin-top:44px;align-items:start}
-.lede{margin:0;font:400 clamp(20px,2.4vw,24px)/1.45 var(--display);letter-spacing:-.01em;max-width:34ch;text-wrap:pretty}
-.facts{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.facts dt{color:var(--muted)}
-.facts dd{margin:0;font-weight:600;text-align:right}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.chip{display:inline-flex;align-items:center;gap:6px;font:500 15px var(--body);text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:8px 15px;transition:border-color .2s}
-.chip:hover{border-color:var(--ink)}
-.ext{width:12px;height:12px;flex:none;opacity:.55}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:90;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:6px}
+.mono{font-family:var(--mono)}
 
-/* ---------- panels ---------- */
-.panel{animation:swap .5s var(--ease) both}
-@keyframes swap{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-section{padding-top:80px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:24px}
-h2{margin:0;font:600 clamp(26px,3.4vw,34px)/1.1 var(--display);letter-spacing:-.025em}
-.sec-head p{margin:0;color:var(--muted);font-size:15px;max-width:40ch;text-align:right}
+/* ---------- nav ---------- */
+.bar{position:sticky;top:0;z-index:40;background:rgba(13,17,23,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.bar.scrolled{border-color:var(--line2)}
+.bar-in{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;color:var(--ink);font-weight:600}
+.brand img{width:32px;height:32px;border-radius:50%;border:1px solid var(--line)}
+.brand .mono{font-size:13px;color:var(--muted);font-weight:400}
+.nav{display:flex;gap:2px}
+.nav a{font-size:14px;color:var(--text);text-decoration:none;padding:6px 10px;border-radius:6px}
+.nav a:hover{background:var(--card)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--font);text-decoration:none;color:#fff;background:var(--green2);border:1px solid rgba(240,246,252,.1);border-radius:6px;padding:7px 16px;cursor:pointer;transition:background .2s,transform .2s var(--ease)}
+.btn:hover{background:#2ea043;transform:translateY(-1px)}
+.btn.sec{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn.sec:hover{background:var(--card2);border-color:#8b949e}
+.btn svg{width:16px;height:16px}
 
-/* work grid: rows of two, ruled not boxed */
-.work{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
-.work article{padding:24px 0 28px;border-top:1px solid var(--line)}
-.work h3,.list h3{margin:0;font:600 22px/1.25 var(--display);letter-spacing:-.015em}
-.work h3 a{text-decoration:none}
-.work h3 a:hover{color:var(--accent)}
-.what{margin:4px 0 0;color:var(--muted)}
-.work ul,.list ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
-.work li,.list li{position:relative;padding-left:18px;font-size:15.5px;color:var(--muted)}
-.work li::before,.list li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:2px;border-radius:2px;background:var(--accent)}
-li b{color:var(--ink);font-weight:600}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:13px;color:var(--muted);background:color-mix(in srgb,var(--accent) 8%,var(--surface));border-radius:6px;padding:3px 9px}
-.out{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:600;font-size:15px;text-decoration:none;color:var(--accent)}
-.out:hover{text-decoration:underline;text-underline-offset:3px}
-.flag{display:inline-block;vertical-align:4px;margin-left:8px;font:600 12px var(--body);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:99px;padding:1px 9px}
+/* ---------- hero (README header, alive) ---------- */
+.hero{position:relative;border-bottom:1px solid var(--line2);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 38%,rgba(13,17,23,.6) 55%,rgba(13,17,23,0) 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;min-height:min(680px,calc(100vh - 64px));display:flex;flex-direction:column;justify-content:center;padding-block:64px}
+.hero h1{margin:0;font:700 clamp(54px,9vw,112px)/.95 var(--font);letter-spacing:-.045em;color:#fff;animation:up .9s var(--ease) both}
+.handle{margin:14px 0 0;font:15px var(--mono);color:var(--muted);animation:up .9s .08s var(--ease) both}
+.role{margin:26px 0 0;font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--text);max-width:34ch;animation:up .9s .16s var(--ease) both}
+.role b{color:#fff;font-weight:600}
+.role .k{color:var(--green);font-weight:600}
+.sub{margin:10px 0 0;color:var(--muted);font-size:17px;max-width:46ch;animation:up .9s .22s var(--ease) both}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font:14.5px var(--mono);color:var(--green);animation:up .9s .28s var(--ease) both}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--green);animation:ping 2.2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(63,185,80,.6)}80%,100%{box-shadow:0 0 0 9px rgba(63,185,80,0)}}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;animation:up .9s .34s var(--ease) both}
+.cta .btn{padding:10px 18px;font-size:15px}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hint{position:absolute;right:24px;bottom:18px;z-index:2;font:12.5px var(--mono);color:var(--muted)}
 
-/* dated list: experience, roles, sessions */
-.list > article{display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 32px;padding:24px 0;border-top:1px solid var(--line)}
-.when{font-size:14.5px;color:var(--muted);padding-top:4px}
-.org{margin:2px 0 0;color:var(--muted);font-size:15.5px}
-.list p.note{margin:10px 0 0;color:var(--muted);font-size:15.5px;max-width:62ch}
+/* ---------- numbers ---------- */
+.nums{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line2)}
+.nums div{padding:22px 24px;border-left:1px solid var(--line2)}
+.nums div:first-child{border-left:0}
+.nums strong{display:block;font:700 28px/1.1 var(--font);color:#fff;letter-spacing:-.02em}
+.nums span{font-size:13.5px;color:var(--muted)}
 
-/* stack */
-.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px}
-.stack h3{margin:0 0 6px;font:600 16px var(--body)}
-.stack p{margin:0;color:var(--muted);font-size:15.5px}
+/* ---------- sections ---------- */
+section{padding-top:96px}
+h2{margin:0 0 6px;font:600 24px/1.25 var(--font);color:var(--ink);padding-bottom:10px;border-bottom:1px solid var(--line2);display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+h2 small{font:400 14px var(--font);color:var(--muted)}
+.lead{margin:14px 0 28px;color:var(--muted);max-width:66ch}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
 
-/* community feature photo */
-.feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end;margin-top:8px}
-.feature figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/2;background:var(--line)}
-.feature img{width:100%;height:100%;object-fit:cover}
-.feature blockquote{margin:0;font:400 clamp(20px,2.2vw,24px)/1.45 var(--display);letter-spacing:-.01em}
-.feature cite{display:block;margin-top:14px;font:400 15px var(--body);color:var(--muted);font-style:normal}
+/* ---------- README project cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .25s,transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{border-color:#8b949e;transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(0,0,0,.9)}
+.card.wide{grid-column:1/-1}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.cards.three .c-foot p{font-size:14px}
+.c-head{display:flex;align-items:center;gap:10px;height:44px;padding:0 16px}
+.c-head b{font-size:15px;color:var(--ink);font-weight:600}
+.ico{width:20px;height:20px;border-radius:5px;flex:none}
+.ico.l{display:grid;place-items:center;background:var(--line);color:var(--ink);font:700 12px var(--font)}
+.dom{margin-left:auto;font:12px var(--mono);color:var(--muted);transition:color .2s}
+.card:hover .dom{color:var(--blue)}
+.c-shot{position:relative;aspect-ratio:16/10;background:#0d1117;overflow:hidden;border-top:2px solid var(--line2)}
+.card.wide .c-shot{aspect-ratio:16/7.2}
+.c-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .6s ease-out,transform 8s ease}
+.c-shot.ready img{opacity:1}
+.card:hover .c-shot.ready img{transform:translateY(calc(-1 * var(--pan,0px)))}
+.bar{position:absolute;left:0;top:-2px;height:2px;width:100%;background:var(--green);transform-origin:0 0;transform:scaleX(0);z-index:2}
+.c-shot.loading .bar{animation:load 1.4s cubic-bezier(.4,0,.2,1) forwards}
+.c-shot.ready .bar{transform:scaleX(1);opacity:0;transition:opacity .3s .2s}
+@keyframes load{0%{transform:scaleX(0)}60%{transform:scaleX(.7)}100%{transform:scaleX(.92)}}
+.skel{position:absolute;inset:0;padding:11% 7%;display:flex;flex-direction:column;gap:12px;transition:opacity .4s}
+.skel i{display:block;height:22px;border-radius:4px;background:var(--line2);animation:pulse 1s ease-in-out infinite}
+.skel i.s{height:9px}
+.skel i.btn{height:30px;margin-top:10px;border-radius:6px}
+.c-shot.ready .skel{opacity:0}
+.c-shot.failed .skel i{animation:none}
+@keyframes pulse{50%{opacity:.45}}
+.c-foot{padding:14px 16px 16px;border-top:1px solid var(--line2);flex:1;display:flex;flex-direction:column;gap:10px}
+.c-foot p{margin:0;font-size:14.5px;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font:12px var(--mono);color:var(--blue);background:rgba(56,139,253,.1);border-radius:99px;padding:2px 10px}
+.sub-h{margin:56px 0 16px;font:600 18px var(--font);color:var(--ink)}
 
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;grid-auto-flow:dense;gap:10px}
-.gallery button{all:unset;position:relative;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--line)}
-.gallery button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.gallery .w{grid-column:span 2}.gallery .t{grid-row:span 2}.gallery .b{grid-column:span 2;grid-row:span 2}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.gallery button:hover img{transform:scale(1.04)}
-.lb{position:fixed;inset:0;z-index:60;background:rgba(8,9,11,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;opacity:0;pointer-events:none;transition:opacity .3s}
-.lb.open{opacity:1;pointer-events:auto}
-.lb img{max-width:min(100%,1400px);max-height:80vh;border-radius:10px;object-fit:contain}
-.lb p{margin:0;color:#ddd;font-size:15px;text-align:center}
-.lb .close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);right:16px;color:#eee;border-color:#444}
-.lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#eee;border-color:#444}
-.lb .prev{left:16px}.lb .next{right:16px}
+/* ---------- open source ---------- */
+.repos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.repo{border:1px solid var(--line);border-radius:6px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,background .2s}
+.repo:hover{border-color:#8b949e;background:var(--card)}
+.r-top{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.r-top b{color:var(--blue);font-size:14.5px;font-weight:600;word-break:break-all}
+.repo:hover .r-top b{text-decoration:underline}
+.pub{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;color:var(--muted)}
+.repo p{margin:0;font-size:14px;color:var(--muted)}
+.lang{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);margin-top:auto}
+.lang i{width:12px;height:12px;border-radius:50%;background:#A97BFF}
+.graph{margin-top:28px;border:1px solid var(--line);border-radius:6px;padding:16px;overflow-x:auto}
+.graph img{min-width:680px;width:100%}
 
-/* contact */
-.contact{margin-top:96px;padding:56px 0 40px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
-.contact h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.035em;max-width:16ch}
-.contact .open{margin:16px 0 0;color:var(--muted)}
-.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.email{all:unset;cursor:pointer;font:600 clamp(18px,2.2vw,22px) var(--display);border-bottom:2px solid var(--accent);padding-bottom:2px}
-.email:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:24px 0 48px;color:var(--faint);font-size:14px}
+/* ---------- experience ---------- */
+.tl{position:relative;margin-top:24px}
+.tl::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:var(--line2)}
+.tl .fill{position:absolute;left:15px;top:8px;width:2px;height:0;background:linear-gradient(var(--green),var(--blue))}
+.job{position:relative;display:grid;grid-template-columns:32px 160px minmax(0,1fr);gap:0 20px;padding-bottom:30px}
+.job .pin{width:32px;height:32px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;z-index:1;transition:border-color .4s,background .4s}
+.job .pin svg{width:16px;height:16px;color:var(--muted);transition:color .4s}
+.job.in .pin{border-color:var(--green);background:rgba(46,160,67,.15)}
+.job.in .pin svg{color:var(--green)}
+.when{font:13px var(--mono);color:var(--muted);padding-top:7px}
+.job h3{margin:4px 0 0;font:600 17px var(--font);color:var(--ink)}
+.job .org{color:var(--muted);font-size:14.5px}
+.job .org a{color:var(--blue);text-decoration:none}
+.job .org a:hover{text-decoration:underline}
+.job p{margin:8px 0 0;color:var(--text);font-size:15px;max-width:64ch}
+.job b{color:#fff}
+.flag{display:inline-block;vertical-align:2px;margin-left:8px;font:500 12px var(--font);color:var(--green);border:1px solid rgba(63,185,80,.4);border-radius:99px;padding:0 8px}
+
+/* ---------- community ---------- */
+.comm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:24px}
+.comm h3{margin:0;font:700 clamp(30px,3.6vw,42px)/1.1 var(--font);letter-spacing:-.03em;color:#fff}
+.comm h3 span{color:var(--green)}
+.comm p{color:var(--muted);font-size:17px;max-width:50ch}
+.net{width:100%;height:auto}
+.net .e{stroke:var(--line);stroke-width:1.5;stroke-dasharray:3 6;animation:flow 2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+.net .n{transform-box:fill-box;transform-origin:center;animation:breathe 3.2s ease-in-out infinite}
+.net .n:nth-of-type(2n){animation-delay:-1.2s}.net .n:nth-of-type(3n){animation-delay:-2.1s}
+@keyframes breathe{50%{transform:scale(1.15)}}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.box{border:1px solid var(--line);border-radius:8px;padding:20px;background:var(--card)}
+.box .when{padding:0}
+.box h4{margin:6px 0 0;font:600 17px var(--font);color:var(--ink)}
+.box .org{margin:2px 0 0;color:var(--green);font-size:14px;font-weight:500}
+.box p{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
+.box ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.box li{margin-top:4px}.box li b{color:var(--ink);font-weight:600}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;margin-top:28px;scrollbar-color:var(--line) transparent}
+.strip button{all:unset;flex:none;height:280px;border-radius:8px;overflow:hidden;scroll-snap-align:start;cursor:zoom-in;border:1px solid var(--line);background:var(--card)}
+.strip button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.strip img{height:100%;width:auto;filter:saturate(.9);transition:transform .6s var(--ease),filter .3s}
+.strip button:hover img{transform:scale(1.04);filter:none}
+.note{font-size:13.5px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+
+/* ---------- stack + contact ---------- */
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stack code{font:13.5px var(--mono);color:var(--text);background:rgba(110,118,129,.2);border-radius:6px;padding:4px 10px;transition:background .2s,color .2s}
+.stack code:hover{background:rgba(56,139,253,.2);color:#fff}
+.contact{margin-top:96px;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:300px minmax(0,1fr)}
+.contact .pic{background:var(--bg2);display:grid;place-items:center;padding:28px;border-right:1px solid var(--line)}
+.contact .pic img{width:220px;height:220px;border-radius:50%}
+.contact .txt{padding:40px}
+.contact h3{margin:0;font:700 clamp(28px,3.4vw,40px)/1.1 var(--font);letter-spacing:-.03em;color:#fff}
+.contact p{color:var(--muted);max-width:52ch}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badge{display:inline-flex;align-items:center;gap:8px;font:600 12.5px var(--font);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:9px 14px;text-decoration:none;cursor:pointer;transition:border-color .2s,background .2s}
+.badge:hover{border-color:#8b949e;background:var(--card)}
+.badge svg{width:15px;height:15px}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:28px 0 44px;color:var(--muted);font-size:13px}
 footer a{color:var(--muted)}
-.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translate(-50%,16px);background:var(--ink);color:var(--paper);font-size:14px;padding:9px 16px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease)}
+
+.lb{position:fixed;inset:0;z-index:80;background:rgba(1,4,9,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:min(100%,1400px);max-height:80vh;border-radius:8px;object-fit:contain}
+.lb p{margin:0;color:var(--text);font-size:14px}
+.lb .x{position:absolute;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.lb .close{top:calc(env(safe-area-inset-top,0px) + 16px);right:16px}
+.lb .prev{left:16px;top:50%}.lb .next{right:16px;top:50%}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translate(-50%,16px);z-index:85;background:var(--ink);color:var(--bg);font-size:14px;padding:8px 16px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
-/* ---------- responsive ---------- */
-@media (max-width:860px){
-  .intro,.feature,.contact{grid-template-columns:1fr;gap:28px}
-  .stack{grid-template-columns:1fr 1fr}
-  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero .fade{background:linear-gradient(0deg,var(--bg) 0%,var(--bg) 45%,rgba(13,17,23,.5) 65%,rgba(13,17,23,.1) 100%)}
+  .hero-in{justify-content:flex-end;min-height:760px;padding-bottom:48px}
+  .hint{display:none}
+  .nums{grid-template-columns:repeat(3,1fr)}
+  .nums div:nth-child(4){border-left:0}
+  .nums div:nth-child(n+4){border-top:1px solid var(--line2)}
+  .comm{grid-template-columns:1fr}
+  .roles{grid-template-columns:1fr}
+  .cards.three{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr}
+  .contact .pic{border-right:0;border-bottom:1px solid var(--line)}
 }
-@media (max-width:620px){
-  .wrap{padding-inline:18px}
-  .hero{padding-top:44px}
-  .work{grid-template-columns:1fr}
-  .list > article{grid-template-columns:1fr;gap:2px}
-  .when{padding-top:0}
-  .sec-head{flex-direction:column;align-items:flex-start;gap:6px}
-  .sec-head p{text-align:left}
-  .stack{grid-template-columns:1fr}
-  .bar .btn{display:none}
-  .view-tab{font-size:clamp(30px,9.1vw,48px);-webkit-text-stroke-width:1.1px}
-  .lede{max-width:none}
+@media (max-width:640px){
+  .wrap{padding-inline:16px}
+  .brand .mono{display:none}
+  .hero-in{min-height:700px}
+  .nums{grid-template-columns:repeat(2,1fr)}
+  .nums div{border-left:0!important;border-top:1px solid var(--line2);padding:16px}
+  .nums div:nth-child(odd){border-right:1px solid var(--line2)}
+  .nums div:first-child,.nums div:nth-child(2){border-top:0}
+  .nums div:last-child{grid-column:1/-1;border-right:0}
+  .cards,.cards.three,.repos,.two{grid-template-columns:1fr}
+  .card.wide .c-shot{aspect-ratio:16/10}
+  .job{grid-template-columns:32px minmax(0,1fr);gap:0 14px}
+  .job .when{grid-column:2;padding-top:4px}
+  .job > div:last-child{grid-column:2}
+  .strip button{height:210px}
+  .contact .txt{padding:26px 20px}
+  section{padding-top:72px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
 }
 </style>
 </head>
-<body data-view="mobile">
-<a class="skip" href="#content">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ext" viewBox="0 0 12 12"><path d="M4 2h6v6M10 2 2 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<body>
+<a class="skip" href="#built">Skip to things I've built</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="brief" viewBox="0 0 16 16"><path fill="currentColor" d="M6.75 0h2.5C10.216 0 11 .784 11 1.75V3h3.25c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25v-8.5C0 3.784.784 3 1.75 3H5V1.75C5 .784 5.784 0 6.75 0ZM3.5 9.5a3.49 3.49 0 0 1-2-.627v4.377c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V8.873a3.49 3.49 0 0 1-2 .627Zm-1.75-5a.25.25 0 0 0-.25.25V6a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V4.75a.25.25 0 0 0-.25-.25ZM9.5 3V1.75a.25.25 0 0 0-.25-.25h-2.5a.25.25 0 0 0-.25.25V3Z"/></symbol>
+  <symbol id="rocket" viewBox="0 0 16 16"><path fill="currentColor" d="M14.064 0h.186C15.216 0 16 .784 16 1.75v.186a8.752 8.752 0 0 1-2.564 6.186l-.458.459c-.314.314-.641.616-.979.904v3.207c0 .608-.315 1.172-.833 1.49l-2.774 1.707a.749.749 0 0 1-1.11-.418l-.954-3.102a1.214 1.214 0 0 1-.145-.125L3.754 9.816a1.218 1.218 0 0 1-.124-.145L.528 8.717a.749.749 0 0 1-.418-1.11l1.71-2.774A1.748 1.748 0 0 1 3.31 4h3.204c.288-.338.59-.665.904-.979l.459-.458A8.749 8.749 0 0 1 14.064 0ZM8.938 3.623h-.002l-.458.458c-.76.76-1.437 1.598-2.02 2.5l-1.5 2.317 2.143 2.143 2.317-1.5c.902-.583 1.74-1.26 2.499-2.02l.459-.458a7.25 7.25 0 0 0 2.123-5.127V1.75a.25.25 0 0 0-.25-.25h-.186a7.249 7.249 0 0 0-5.125 2.123ZM3.56 14.56c-.732.732-2.334 1.045-3.005 1.148a.234.234 0 0 1-.201-.064.234.234 0 0 1-.064-.201c.103-.671.416-2.273 1.15-3.003a1.502 1.502 0 1 1 2.12 2.12Zm6.94-3.935c-.088.06-.177.118-.266.175l-2.35 1.521.548 1.783 1.949-1.2a.25.25 0 0 0 .119-.213ZM3.678 8.116 5.2 5.766c.058-.09.117-.178.176-.266H3.309a.25.25 0 0 0-.213.119l-1.2 1.95ZM12 5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></symbol>
+  <symbol id="people" viewBox="0 0 16 16"><path fill="currentColor" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></symbol>
+</svg>
 
-<div class="bar" id="bar">
+<header class="bar" id="bar">
   <div class="wrap bar-in">
-    <a class="name" href="#top">Gideon Jones</a>
-    <div class="bar-actions">
-      <button class="mini-switch" id="miniSwitch" type="button">Switch view</button>
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-      <a class="btn" href="#contact">Get in touch</a>
-    </div>
+    <a class="brand" href="#top"><img src="brand/avatar-256.jpg" alt="" width="32" height="32">Gideon Jones <span class="mono">@Gideonjon</span></a>
+    <nav class="nav" aria-label="Sections"><a href="#built">Things I've built</a><a href="#oss">Open source</a><a href="#experience">Experience</a><a href="#community">Community</a></nav>
+    <a class="btn" href="#contact">Hire me</a>
   </div>
-</div>
+</header>
 
 <main id="top">
-  <header class="wrap hero">
-    <h1 class="hello">Hi, I'm <b>Gideon Jones</b><span class="sr">, mobile engineer and community builder</span><span class="status">Open to work</span></h1>
-
-    <div class="views" role="tablist" aria-label="Choose a view of my work">
-      <button class="view-tab" role="tab" id="tab-mobile" aria-controls="panel-mobile" aria-selected="true" data-view="mobile">Mobile developer</button>
-      <button class="view-tab" role="tab" id="tab-community" aria-controls="panel-community" aria-selected="false" tabindex="-1" data-view="community">Community builder</button>
-    </div>
-    <p class="view-hint">Tap either line to switch what you see below.</p>
-
-    <!-- intro: one per view -->
-    <div class="intro" data-for="mobile">
-      <div>
-        <p class="lede">I build iOS, Android and Flutter apps for payments, crypto and commerce. I founded Raba, a crypto-to-fiat payment app, and took it to acquisition.</p>
-        <div class="links">
-          <a class="chip" href="https://github.com/Gideonjon" target="_blank" rel="noopener">GitHub <svg class="ext"><use href="#ext"/></svg></a>
-          <a class="chip" href="https://x.com/gideonjones_" target="_blank" rel="noopener">X <svg class="ext"><use href="#ext"/></svg></a>
-          <a class="chip" href="https://www.shipporlabs.space/" target="_blank" rel="noopener">Shippor Labs <svg class="ext"><use href="#ext"/></svg></a>
-        </div>
+  <!-- ===== hero: the README header, alive ===== -->
+  <div class="hero">
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <div class="fade"></div>
+    <div class="wrap hero-in">
+      <h1>Gideon Jones</h1>
+      <p class="handle">@Gideonjon</p>
+      <p class="role"><b>Mobile engineer, Android &amp; iOS,</b> with a <span class="k">knack for building communities.</span></p>
+      <p class="sub">5+ years shipping fintech and Web3 apps: trading apps, crypto payments, SDKs and MVPs taken to production.</p>
+      <span class="status"><i></i>open to full-time, contract &amp; freelance</span>
+      <div class="cta">
+        <a class="btn" href="#built">See what I've built</a>
+        <a class="btn sec" href="https://github.com/Gideonjon" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a>
       </div>
-      <dl class="facts">
-        <div><dt>Shipping mobile apps</dt><dd>4+ years</dd></div>
-        <div><dt>Downloads across apps</dt><dd>1M+</dd></div>
-        <div><dt>Store ratings</dt><dd>4.8★</dd></div>
-        <div><dt>Platforms</dt><dd>iOS, Android, Flutter</dd></div>
-      </dl>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="nums" role="list">
+      <div role="listitem"><strong>5+</strong><span>years shipping mobile</span></div>
+      <div role="listitem"><strong>1M+</strong><span>downloads across apps</span></div>
+      <div role="listitem"><strong>4.8★</strong><span>store rating</span></div>
+      <div role="listitem"><strong>1</strong><span>startup acquired (Raba)</span></div>
+      <div role="listitem"><strong>VP</strong><span>Intl Affairs, NACOS National</span></div>
     </div>
 
-    <div class="intro" data-for="community" hidden>
-      <div>
-        <p class="lede">I bring student developers together to learn, build and ship. I lead international affairs for NACOS National and the mobile track at GDG on Campus, University of Uyo.</p>
-        <div class="links">
-          <a class="chip" href="https://x.com/gideonjones_" target="_blank" rel="noopener">X <svg class="ext"><use href="#ext"/></svg></a>
-          <a class="chip" href="https://github.com/Gideonjon" target="_blank" rel="noopener">GitHub <svg class="ext"><use href="#ext"/></svg></a>
-          <a class="chip" href="#gallery">See the photos</a>
-        </div>
+    <!-- ===== things I've built ===== -->
+    <section id="built">
+      <h2>Things I've built <small>live products, tap any card to open it</small></h2>
+      <p class="lead">Real apps with real users. Each card shows the live product.</p>
+      <div class="cards">
+<a class="card wide rv" href="https://www.shipporlabs.space/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">S</span><b>Shippor Labs</b><span class="dom">shipporlabs.space ↗</span></div>
+  <div class="c-shot" data-local="projects/shippor-labs.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>My product studio: we find real problems and ship software for them across mobile, web, Web3 and AI.</p><div class="tags"><span>Studio</span><span>Founder</span></div></div>
+</a>
+<a class="card rv" href="https://kontena.store" target="_blank" rel="noopener">
+  <div class="c-head"><img class="ico" src="projects/icons/kontena.png" alt="" width="20" height="20"><b>Kontena</b><span class="dom">kontena.store ↗</span></div>
+  <div class="c-shot" data-local="projects/kontena.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Group buying and trade escrow for importers in Nigeria and Ghana. Funds release only after inspection.</p><div class="tags"><span>Stellar</span><span>USDC</span><span>Paystack</span></div></div>
+</a>
+<a class="card rv" href="https://potfolio.xyz/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">P</span><b>Potfolio</b><span class="dom">potfolio.xyz ↗</span></div>
+  <div class="c-shot" data-site="https://potfolio.xyz/" data-og="https://potfolio.xyz/og.png" style="--tint:#1E2A4A">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>AI-guided investing toward a goal you name, with tokenized stocks traded in USDC on Base.</p><div class="tags"><span>Base</span><span>AI</span><span>USDC</span></div></div>
+</a>
+<a class="card rv" href="https://userehearse.xyz/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">R</span><b>Rehearse</b><span class="dom">userehearse.xyz ↗</span></div>
+  <div class="c-shot" data-local="projects/rehearse.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Demo-first memecoin trading: practise on live prices with demo funds, then trade NEAR for real.</p><div class="tags"><span>NEAR</span><span>Rhea Finance</span></div></div>
+</a>
+<a class="card rv" href="https://callit.my/" target="_blank" rel="noopener">
+  <div class="c-head"><img class="ico" src="projects/icons/callit.png" alt="" width="20" height="20"><b>Callit</b><span class="dom">callit.my ↗</span></div>
+  <div class="c-shot" data-local="projects/callit.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Prediction markets for any claim, funded from NEAR, Base or Ethereum, with an AI summary of the crowd.</p><div class="tags"><span>NEAR</span><span>Base</span><span>AI</span></div></div>
+</a>
+<a class="card rv" href="https://purposemoney.vercel.app/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">P</span><b>Purpose Money</b><span class="dom">purposemoney.vercel.app ↗</span></div>
+  <div class="c-shot" data-local="projects/purpose-money.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>A family remittance pot for food, rent and school fees, with an AI guardian checking every payment.</p><div class="tags"><span>NEAR</span><span>AI</span></div></div>
+</a>
+<a class="card rv" href="https://ojapos.web.app/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">O</span><b>Oja POS</b><span class="dom">ojapos.web.app ↗</span></div>
+  <div class="c-shot" data-local="projects/oja-pos.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Turns a phone into a till for Lightning, card, transfer and cash, plus airtime, data and power.</p><div class="tags"><span>Lightning</span><span>Open source</span></div></div>
+</a>
+<a class="card rv" href="https://alert-ledger.appwrite.network/" target="_blank" rel="noopener">
+  <div class="c-head"><img class="ico" src="projects/icons/alert-ledger.png" alt="" width="20" height="20"><b>Alert Ledger</b><span class="dom">alert-ledger.appwrite.network ↗</span></div>
+  <div class="c-shot" data-local="projects/alert-ledger.jpg" style="--tint:#161b22">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Turns Nigerian bank transaction alerts into a clear, readable personal finance record.</p><div class="tags"><span>Appwrite</span><span>Fintech</span></div></div>
+</a>
+<a class="card rv" href="https://usesplitsheet.web.app/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">S</span><b>Split Sheet</b><span class="dom">usesplitsheet.web.app ↗</span></div>
+  <div class="c-shot" data-site="https://usesplitsheet.web.app/" style="--tint:#9C1F52">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Collaborators sign and timestamp each person’s share of a song, anchored on-chain.</p><div class="tags"><span>E-signatures</span><span>Hackathon</span></div></div>
+</a>
+<a class="card rv" href="https://campus-vote-f26fc.web.app/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">C</span><b>Campus Vote</b><span class="dom">campus-vote-f26fc.web.app ↗</span></div>
+  <div class="c-shot" data-site="https://campus-vote-f26fc.web.app/" style="--tint:#1F3FB8">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Students vote in campus elections from any device instead of queueing at a polling table.</p><div class="tags"><span>Flutter Web</span><span>Firebase</span></div></div>
+</a>
+<a class="card rv" href="https://etibeapp.xyz" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">E</span><b>Etibe</b><span class="dom">etibeapp.xyz ↗</span></div>
+  <div class="c-shot" data-site="https://etibeapp.xyz" style="--tint:#8A5A12">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>A Web3 mobile app on Umi Network that took 3rd place at the Umi Hackathon.</p><div class="tags"><span>Mobile</span><span>Hackathon</span></div></div>
+</a>
       </div>
-      <dl class="facts">
-        <div><dt>NACOS National</dt><dd>VP, International Affairs</dd></div>
-        <div><dt>GDG on Campus UniUyo</dt><dd>Mobile Lead</dd></div>
-        <div><dt>Campus community growth</dt><dd>+60%</dd></div>
-        <div><dt>Hackathon wins</dt><dd>1st &amp; 3rd, Umi</dd></div>
-      </dl>
-    </div>
-  </header>
 
-  <div id="content">
-  <!-- ================= MOBILE ================= -->
-  <div class="wrap panel" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile">
-
-    <section id="projects">
-      <div class="sec-head"><h2>Things I've built</h2><p>Live products of my own. Each one is open to try.</p></div>
-      <div class="work">
-        <article>
-          <h3><a href="https://kontena.store" target="_blank" rel="noopener">Kontena</a><span class="flag">Live</span></h3>
-          <p class="what">Trade escrow for importers in Nigeria and Ghana.</p>
-          <ul>
-            <li>Suppliers get 30% when they accept an order; the other 70% is released only after inspection and shipping, or refunded if a check fails.</li>
-            <li>Traders pool group orders to fill a container, pay from a naira wallet, and suppliers are paid in dollars.</li>
-          </ul>
-          <div class="tags"><span>Stellar</span><span>USDC escrow</span><span>Paystack</span><span>Cloudflare Workers</span></div>
-          <a class="out" href="https://kontena.store" target="_blank" rel="noopener">kontena.store <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://potfolio.xyz/" target="_blank" rel="noopener">Potfolio</a><span class="flag">Live</span></h3>
-          <p class="what">AI-guided investing toward a goal you name.</p>
-          <ul>
-            <li>Set a target like $100k in 10 years and see the monthly amount needed, adjusted for inflation.</li>
-            <li>An AI guide proposes a mix of tokenized stocks and explains each pick; you approve every trade, made in USDC on Base.</li>
-          </ul>
-          <div class="tags"><span>Base</span><span>USDC</span><span>Tokenized stocks</span><span>AI</span></div>
-          <a class="out" href="https://potfolio.xyz/" target="_blank" rel="noopener">potfolio.xyz <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://ojapos.web.app/" target="_blank" rel="noopener">Oja POS</a><span class="flag">Open source</span></h3>
-          <p class="what">Turns a phone into a till for market traders and POS agents.</p>
-          <ul>
-            <li>Takes Bitcoin over Lightning, card, transfer, USSD and cash, and sells airtime, data, TV and electricity from a naira float.</li>
-            <li>Non-custodial: traders connect their own Lightning wallet. Built for Dakar Bitcoin Hack 2026.</li>
-          </ul>
-          <div class="tags"><span>Lightning</span><span>Paystack</span><span>Firebase</span><span>MIT licence</span></div>
-          <a class="out" href="https://ojapos.web.app/" target="_blank" rel="noopener">ojapos.web.app <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://userehearse.xyz/" target="_blank" rel="noopener">Rehearse</a><span class="flag">Live</span></h3>
-          <p class="what">Practise memecoin trading on NEAR before risking real money.</p>
-          <ul>
-            <li>A 100 NEAR demo balance runs on live prices and real pool depth, so price impact is realistic.</li>
-            <li>One switch moves to a self-custodied wallet to trade for real through Rhea Finance.</li>
-          </ul>
-          <div class="tags"><span>NEAR</span><span>Rhea Finance</span><span>Non-custodial wallet</span></div>
-          <a class="out" href="https://userehearse.xyz/" target="_blank" rel="noopener">userehearse.xyz <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://www.callit.my/" target="_blank" rel="noopener">Callit</a><span class="flag">Live</span></h3>
-          <p class="what">Turn any headline or tweet into a prediction market.</p>
-          <ul>
-            <li>Drafts a YES/NO market on Panta in under a minute, with resolution rules and sources written first.</li>
-            <li>The community trades in USDC and creators earn a share of fees. Built for Colosseum's Crypto World's Fair.</li>
-          </ul>
-          <div class="tags"><span>Flutter</span><span>Solana</span><span>Panta API</span><span>USDC</span></div>
-          <a class="out" href="https://www.callit.my/" target="_blank" rel="noopener">callit.my <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://usesplitsheet.web.app/" target="_blank" rel="noopener">Split Sheet</a><span class="flag">Live</span></h3>
-          <p class="what">Settle song ownership before anyone leaves the studio.</p>
-          <ul>
-            <li>Collaborators sign, timestamp and verify each person's share of a song.</li>
-            <li>Agreements are anchored on-chain so every party can prove them later. Built for BLI Legal Tech Hackathon 2.</li>
-          </ul>
-          <div class="tags"><span>E-signatures</span><span>On-chain timestamping</span><span>Firebase</span></div>
-          <a class="out" href="https://usesplitsheet.web.app/" target="_blank" rel="noopener">usesplitsheet.web.app <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://campus-vote-f26fc.web.app/" target="_blank" rel="noopener">Campus Vote</a><span class="flag">Live</span></h3>
-          <p class="what">Online voting for student elections.</p>
-          <ul>
-            <li>Students vote from any device instead of queueing at a polling table.</li>
-          </ul>
-          <div class="tags"><span>Flutter Web</span><span>Firebase</span></div>
-          <a class="out" href="https://campus-vote-f26fc.web.app/" target="_blank" rel="noopener">campus-vote-f26fc.web.app <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
+      <h3 class="sub-h">Built for clients</h3>
+      <div class="cards three">
+<a class="card rv" href="https://shopittplus.app/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">S</span><b>Shoppit+</b><span class="dom">shopittplus.app ↗</span></div>
+  <div class="c-shot" data-site="https://shopittplus.app/" style="--tint:#C2410C">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Local marketplace with delivery, wallet payments and a vendor dashboard. Android in Kotlin, iOS in SwiftUI.</p><div class="tags"><span>Kotlin</span><span>SwiftUI</span></div></div>
+</a>
+<a class="card rv" href="https://i-pass.org/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">P</span><b>PASS App</b><span class="dom">i-pass.org ↗</span></div>
+  <div class="c-shot" data-site="https://i-pass.org/" style="--tint:#0B6E7F">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Prostate Active Surveillance System. I built the Flutter app across four care pathways.</p><div class="tags"><span>Flutter</span><span>Healthtech</span></div></div>
+</a>
+<a class="card rv" href="https://ethikavest.com/" target="_blank" rel="noopener">
+  <div class="c-head"><span class="ico l">E</span><b>Ethikavest</b><span class="dom">ethikavest.com ↗</span></div>
+  <div class="c-shot" data-site="https://ethikavest.com/" style="--tint:#23763A">
+    <div class="bar"></div>
+    <div class="skel"><i style="width:44%"></i><i style="width:34%"></i><i class="s" style="width:54%"></i><i class="s" style="width:48%"></i><i class="btn" style="width:18%"></i></div>
+  </div>
+  <div class="c-foot"><p>Shariah-aligned investing for Africa: screened investments, guided onboarding and brokerage in one app.</p><div class="tags"><span>Fintech</span></div></div>
+</a>
       </div>
     </section>
 
-    <section id="clients">
-      <div class="sec-head"><h2>Client apps</h2><p>Products I built for other teams, now in users' hands.</p></div>
-      <div class="work">
-        <article>
-          <h3><a href="https://shopittplus.app/" target="_blank" rel="noopener">Shoppit+</a></h3>
-          <p class="what">Local marketplace with delivery, wallet payments and a vendor dashboard.</p>
-          <ul><li>Built the Android app's location flows, API integrations and vendor screens, plus a companion SwiftUI build for iOS.</li></ul>
-          <div class="tags"><span>Kotlin</span><span>SwiftUI</span><span>REST</span></div>
-          <a class="out" href="https://shopittplus.app/" target="_blank" rel="noopener">shopittplus.app <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://i-pass.org/" target="_blank" rel="noopener">PASS App</a></h3>
-          <p class="what">Prostate Active Surveillance System for men's health decisions.</p>
-          <ul><li>Built the Flutter app across four care pathways and shipped Active Surveillance first.</li></ul>
-          <div class="tags"><span>Flutter</span><span>Dart</span><span>Healthtech</span></div>
-          <a class="out" href="https://i-pass.org/" target="_blank" rel="noopener">i-pass.org <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://ethikavest.com/" target="_blank" rel="noopener">Ethikavest</a></h3>
-          <p class="what">Shariah-aligned investing for Africa.</p>
-          <ul><li>Screened investments, guided onboarding and regulated brokerage in one app.</li></ul>
-          <div class="tags"><span>Fintech</span></div>
-          <a class="out" href="https://ethikavest.com/" target="_blank" rel="noopener">ethikavest.com <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
-        <article>
-          <h3><a href="https://www.shipporlabs.space/" target="_blank" rel="noopener">Shippor Labs</a></h3>
-          <p class="what">My product lab: prototype in 30 days, MVP in 60, market validation in 90.</p>
-          <ul><li>Where I take ideas from discovery to a decision to scale or stop.</li></ul>
-          <a class="out" href="https://www.shipporlabs.space/" target="_blank" rel="noopener">shipporlabs.space <svg class="ext"><use href="#ext"/></svg></a>
-        </article>
+    <!-- ===== open source ===== -->
+    <section id="oss">
+      <h2>Open source <small><a href="https://github.com/Gideonjon?tab=repositories" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none">All repositories ↗</a></small></h2>
+      <p class="lead">Kotlin SDKs and tools I maintain for payments and NEAR.</p>
+      <div class="repos">
+<a class="repo rv" href="https://github.com/Gideonjon/near-jsonrpc-kotlin" target="_blank" rel="noopener">
+  <div class="r-top"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.49 2.49 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><b>near-jsonrpc-kotlin</b><span class="pub">Public</span></div>
+  <p>Type-safe Kotlin JSON-RPC client for NEAR, generated from the OpenAPI spec</p>
+  <span class="lang"><i></i>Kotlin</span>
+</a>
+<a class="repo rv" href="https://github.com/Gideonjon/cNGN-Kotlin-SDK" target="_blank" rel="noopener">
+  <div class="r-top"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.49 2.49 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><b>cNGN-Kotlin-SDK</b><span class="pub">Public</span></div>
+  <p>Minimal Kotlin SDK for the cNGN stablecoin API</p>
+  <span class="lang"><i></i>Kotlin</span>
+</a>
+<a class="repo rv" href="https://github.com/Gideonjon/NearScope" target="_blank" rel="noopener">
+  <div class="r-top"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.49 2.49 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><b>NearScope</b><span class="pub">Public</span></div>
+  <p>Inspect and debug NEAR smart contracts from your phone</p>
+  <span class="lang"><i></i>Kotlin</span>
+</a>
+<a class="repo rv" href="https://github.com/Gideonjon/Flutterwave_Integration_Kotlin" target="_blank" rel="noopener">
+  <div class="r-top"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.49 2.49 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><b>Flutterwave_Integration_Kotlin</b><span class="pub">Public</span></div>
+  <p>Flutterwave payment integration ported to Kotlin</p>
+  <span class="lang"><i></i>Kotlin</span>
+</a>
       </div>
+      <div class="graph rv"><img src="https://raw.githubusercontent.com/Gideonjon/Gideonjon/main/assets/contributions.svg" alt="My GitHub contribution graph" loading="lazy" width="1200" height="200"></div>
     </section>
 
+    <!-- ===== experience ===== -->
     <section id="experience">
-      <div class="sec-head"><h2>Experience</h2><p>Most recent first.</p></div>
-      <div class="list">
-        <article>
-          <div class="when">Oct 2024 – Mar 2025</div>
-          <div>
-            <h3>Mobile Engineer</h3><p class="org"><a href="https://cafx.io/" target="_blank" rel="noopener">Cafx</a></p>
-            <ul>
-              <li>Architected an AI-powered crypto trading app handling real-time market data.</li>
-              <li>Lifted user engagement by <b>80%</b> by fixing rendering bottlenecks.</li>
-              <li>Designed the unit, integration and UI tests for core trading flows.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Sep 2024 – Jan 2025</div>
-          <div>
-            <h3>iOS Engineer, contract</h3><p class="org"><a href="https://www.fcmb.com/business-banking/sheventures.php" target="_blank" rel="noopener">SheVentures, FCMB Group</a></p>
-            <ul>
-              <li>Delivered Swift features and custom UI for an enterprise banking platform.</li>
-              <li>Met banking compliance with Keychain storage, encryption and strong authentication.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Aug – Oct 2024</div>
-          <div>
-            <h3>Mobile Engineer</h3><p class="org"><a href="https://swap2naira.com/" target="_blank" rel="noopener">Swap2Naira</a></p>
-            <ul>
-              <li>Built a gift card exchange with secure payments and real-time transactions.</li>
-              <li>Drove <b>50%</b> user growth in 6 months, cut security incidents by <b>40%</b>, reached <b>4.8★</b>.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Jun – Jul 2024</div>
-          <div>
-            <h3>Android Engineer</h3><p class="org">Daily Workout Coach</p>
-            <ul><li>Built fitness and fasting trackers in Kotlin and Java; contributed to <b>1M+</b> downloads and cut load time by <b>30%</b>.</li></ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">2023 – 2024</div>
-          <div>
-            <h3>Founder &amp; Mobile Engineer<span class="flag">Acquired</span></h3><p class="org">Raba</p>
-            <ul>
-              <li>Built a crypto payment app in Swift and Kotlin with full feature parity.</li>
-              <li>Shipped WebSocket real-time payments at <b>99.8%</b> API uptime; set up CI/CD with GitHub Actions and Fastlane.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Jan 2023 – Feb 2024</div>
-          <div>
-            <h3>Mobile Engineer</h3><p class="org"><a href="https://vernsa.com/" target="_blank" rel="noopener">Vernsa</a></p>
-            <ul><li>Led a digital asset payments app end to end; cut transaction time by <b>40%</b> and added MFA and encrypted storage.</li></ul>
-          </div>
-        </article>
+      <h2>Experience <small>most recent first</small></h2>
+      <div class="tl" id="timeline"><span class="fill" id="tlFill"></span>
+        <div class="job"><span class="pin"><svg><use href="#brief"/></svg></span><span class="when">Oct 2024 – Mar 2025</span><div><h3>Mobile Engineer</h3><span class="org"><a href="https://cafx.io/" target="_blank" rel="noopener">Cafx</a></span><p>Architected an AI-powered crypto trading app on real-time market data. Fixing rendering bottlenecks lifted engagement by <b>80%</b>.</p></div></div>
+        <div class="job"><span class="pin"><svg><use href="#brief"/></svg></span><span class="when">Sep 2024 – Jan 2025</span><div><h3>iOS Engineer, contract</h3><span class="org"><a href="https://www.fcmb.com/business-banking/sheventures.php" target="_blank" rel="noopener">SheVentures, FCMB Group</a></span><p>Swift features for an enterprise banking platform, meeting compliance with Keychain storage, encryption and strong authentication.</p></div></div>
+        <div class="job"><span class="pin"><svg><use href="#brief"/></svg></span><span class="when">Aug – Oct 2024</span><div><h3>Mobile Engineer</h3><span class="org"><a href="https://swap2naira.com/" target="_blank" rel="noopener">Swap2Naira</a></span><p>Gift card exchange with secure real-time payments: <b>50%</b> user growth in 6 months, <b>40%</b> fewer security incidents, <b>4.8★</b> rating.</p></div></div>
+        <div class="job"><span class="pin"><svg><use href="#brief"/></svg></span><span class="when">Jun – Jul 2024</span><div><h3>Android Engineer</h3><span class="org">Daily Workout Coach</span><p>Fitness and fasting trackers in Kotlin and Java. Contributed to <b>1M+</b> downloads and cut load time by <b>30%</b>.</p></div></div>
+        <div class="job"><span class="pin"><svg><use href="#rocket"/></svg></span><span class="when">2023 – 2024</span><div><h3>Founder &amp; Mobile Engineer<span class="flag">Acquired</span></h3><span class="org">Raba</span><p>Crypto-to-fiat payment app in Swift and Kotlin: real-time payments over WebSocket at <b>99.8%</b> API uptime, CI/CD with GitHub Actions and Fastlane.</p></div></div>
+        <div class="job"><span class="pin"><svg><use href="#brief"/></svg></span><span class="when">Jan 2023 – Feb 2024</span><div><h3>Mobile Engineer</h3><span class="org"><a href="https://vernsa.com/" target="_blank" rel="noopener">Vernsa</a></span><p>Led a digital-asset payments app end to end. Cut transaction time by <b>40%</b> and added MFA and encrypted storage.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ===== community ===== -->
+    <section id="community">
+      <h2>Community <small>the knack</small></h2>
+      <div class="comm">
+        <div class="rv">
+          <h3>I help student developers <span>ship their first apps.</span></h3>
+          <p>I lead international affairs for NACOS National and the mobile track at GDG on Campus, University of Uyo. I run workshops, host hackathons and connect students with opportunities abroad.</p>
+        </div>
+        <svg class="net rv" viewBox="0 0 520 340" aria-hidden="true">
+          <path class="e" d="M260 170 110 80M260 170 400 70M260 170 450 210M260 170 330 300M260 170 140 280M260 170 50 180M110 80 50 180M400 70 450 210M330 300 450 210M140 280 50 180M110 80 240 30M400 70 240 30"/>
+          <g class="n"><circle cx="110" cy="80" r="20" fill="#161b22" stroke="#3fb950" stroke-width="2"/><use href="#people" x="100" y="70" width="20" height="20" style="color:#3fb950"/></g>
+          <g class="n"><circle cx="400" cy="70" r="24" fill="#161b22" stroke="#2f81f7" stroke-width="2"/><use href="#people" x="388" y="58" width="24" height="24" style="color:#2f81f7"/></g>
+          <g class="n"><circle cx="450" cy="210" r="16" fill="#161b22" stroke="#a371f7" stroke-width="2"/></g>
+          <g class="n"><circle cx="330" cy="300" r="22" fill="#161b22" stroke="#d29922" stroke-width="2"/><use href="#people" x="319" y="289" width="22" height="22" style="color:#d29922"/></g>
+          <g class="n"><circle cx="140" cy="280" r="18" fill="#161b22" stroke="#3fb950" stroke-width="2"/></g>
+          <g class="n"><circle cx="50" cy="180" r="14" fill="#161b22" stroke="#2f81f7" stroke-width="2"/></g>
+          <g class="n"><circle cx="240" cy="30" r="12" fill="#161b22" stroke="#7d8590" stroke-width="2"/></g>
+          <circle cx="260" cy="170" r="50" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+          <clipPath id="me"><circle cx="260" cy="170" r="44"/></clipPath>
+          <image href="brand/avatar-256.jpg" x="216" y="126" width="88" height="88" clip-path="url(#me)"/>
+        </svg>
+      </div>
+
+      <div class="roles">
+        <div class="box rv"><span class="when">current</span><h4>Vice President, International Affairs</h4><p class="org">NACOS National</p><p>International strategy and partnerships for computing students across Nigeria. I coordinate BuildX Nigeria and the NACOS Global Opportunities Summit.</p></div>
+        <div class="box rv"><span class="when">current</span><h4>Mobile Developer Lead</h4><p class="org">GDG on Campus, University of Uyo</p><p>I teach Android and Flutter through hands-on workshops and project-based learning.</p></div>
+        <div class="box rv"><span class="when">jan – mar 2025</span><h4>Layer 2 Education Lead</h4><p class="org">Creator on Campus, UniUyo</p><p>Sessions on Layer 2 blockchains that grew the campus developer community by <b style="color:var(--ink)">60%</b>.</p></div>
+      </div>
+
+      <div class="strip" id="strip" aria-label="Photos from community events">
+        <button type="button"><img src="gallery/web/7.jpg" alt="At the NACOS National 2026 convention" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/8.jpg" alt="Speaking as a special guest at NACOS Day '26" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/2.jpg" alt="Speaking at a GDG on Campus event, University of Uyo" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/12.jpg" alt="On a panel at a media and public relations workshop" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/6.jpg" alt="Group photo at a developer event" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/11.jpg" alt="Addressing attendees as a special guest" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/13.jpg" alt="Answering questions on a workshop panel" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/1.jpg" alt="Students at the NACOS convention" loading="lazy"></button>
+        <button type="button"><img src="gallery/web/5.jpg" alt="A conversation with fellow builders" loading="lazy"></button>
+      </div>
+      <p class="note">Swipe for photos from conventions, workshops and panels. Tap one to enlarge it.</p>
+
+      <div class="two">
+        <div class="box rv"><h4>Events I run</h4><ul><li><b>BuildX NACOS'26</b>, a national hackathon for students across Nigeria</li><li><b>Android &amp; Flutter workshops</b> at GDG on Campus UniUyo</li><li><b>NACOS Global Opportunities Summit</b>, linking students to international programmes</li></ul><h4 style="margin-top:18px">Wins</h4><ul><li><b>1st place</b>, Umi Hackathon</li><li><b>3rd place</b>, Umi Hackathon, with Etibe</li></ul></div>
+        <div class="box rv"><h4>Open to</h4><ul><li>Speaking at developer and student events</li><li>Running mobile workshops and bootcamps</li><li>Judging and mentoring at hackathons</li><li>Partnerships with student communities</li></ul></div>
       </div>
     </section>
 
     <section id="stack">
-      <div class="sec-head"><h2>Tools I work with</h2></div>
-      <div class="stack">
-        <div><h3>Mobile</h3><p>Swift, SwiftUI, UIKit, Kotlin, Java, Jetpack Compose, Flutter, React Native</p></div>
-        <div><h3>Architecture</h3><p>MVVM, MVI, Clean Architecture, SOLID, dependency injection, modular design</p></div>
-        <div><h3>APIs &amp; real time</h3><p>REST, WebSocket, GraphQL, APNs, FCM</p></div>
-        <div><h3>Security</h3><p>OAuth, JWT, Keychain, KeyStore, certificate pinning, biometrics</p></div>
-        <div><h3>Ship &amp; test</h3><p>GitHub Actions, Fastlane, Jenkins, XCTest, XCUITest, JUnit, Espresso</p></div>
-        <div><h3>Web3</h3><p>Solana, NEAR, Base, Stellar, Bitcoin Lightning, wallet flows, smart-contract integration</p></div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ================= COMMUNITY ================= -->
-  <div class="wrap panel" id="panel-community" role="tabpanel" aria-labelledby="tab-community" hidden>
-
-    <section>
-      <div class="feature">
-        <figure><img src="gallery/web/2.jpg" width="1080" height="720" alt="Gideon speaking to a room of students at a GDG on Campus event, University of Uyo" loading="lazy"></figure>
-        <blockquote>From campus workshops in Uyo to a national hackathon, I run sessions where students leave with something they built.<cite>GDG on Campus, University of Uyo</cite></blockquote>
-      </div>
+      <h2>Stack</h2>
+      <div class="stack rv"><code>Kotlin</code><code>Jetpack Compose</code><code>Coroutines</code><code>Swift</code><code>SwiftUI</code><code>Flutter</code><code>Dart</code><code>React Native</code><code>MVVM</code><code>Clean Architecture</code><code>Retrofit</code><code>WebSockets</code><code>Firebase</code><code>WalletConnect</code><code>NEAR</code><code>Base</code><code>Stellar</code><code>Lightning</code><code>Paystack</code><code>TypeScript</code><code>Python</code><code>GitHub Actions</code><code>Fastlane</code></div>
     </section>
 
-    <section id="roles">
-      <div class="sec-head"><h2>Where I lead</h2><p>Current roles in student and developer communities.</p></div>
-      <div class="list">
-        <article>
-          <div class="when">Current</div>
-          <div>
-            <h3>Vice President, International Affairs</h3><p class="org">NACOS National, the National Association of Computing Students</p>
-            <ul>
-              <li>Lead international strategy and global partnerships for computing students across Nigeria.</li>
-              <li>Coordinate BuildX Nigeria and the NACOS Global Opportunities Summit.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Current</div>
-          <div>
-            <h3>Mobile Developer Lead</h3><p class="org">GDG on Campus, University of Uyo</p>
-            <ul><li>Mentor students in Android and Flutter through workshops and project-based learning.</li></ul>
-          </div>
-        </article>
-        <article>
-          <div class="when">Jan – Mar 2025</div>
-          <div>
-            <h3>Layer 2 Education Lead</h3><p class="org">Creator on Campus, University of Uyo</p>
-            <ul><li>Designed and ran sessions on Layer 2 blockchains that grew the campus developer community by <b>60%</b>.</li></ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="events">
-      <div class="sec-head"><h2>Events &amp; sessions</h2><p>Things I've hosted, run or taught.</p></div>
-      <div class="work">
-        <article>
-          <h3>BuildX NACOS'26</h3>
-          <p class="what">Host, national hackathon</p>
-          <ul><li>Brought students from universities across Nigeria together to build production-grade projects.</li></ul>
-        </article>
-        <article>
-          <h3>Android &amp; Flutter workshops</h3>
-          <p class="what">Facilitator, GDG on Campus UniUyo, ongoing</p>
-          <ul><li>Hands-on sessions that take students from a first screen to a working app.</li></ul>
-        </article>
-        <article>
-          <h3>NACOS Global Opportunities Summit</h3>
-          <p class="what">Coordinator</p>
-          <ul><li>Connects computing students with international programmes, partners and opportunities.</li></ul>
-        </article>
-        <article>
-          <h3>Hackathons I've competed in</h3>
-          <p class="what">Building alongside the community</p>
-          <ul>
-            <li><b>1st</b> at the Umi Hackathon with a mobile app on Umi Network protocols.</li>
-            <li><b>3rd</b> at the Umi Hackathon with <a href="https://etibeapp.xyz" target="_blank" rel="noopener">Etibe</a>, a Web3 mobile app.</li>
-            <li>Built Callit at Colosseum's Crypto World's Fair and <a href="https://creatormail.vercel.app" target="_blank" rel="noopener">CreatorMail</a>, now Kelarr.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="sec-head"><h2>From the room</h2><p>Conventions, workshops and panels. Tap a photo to enlarge it.</p></div>
-      <div class="gallery" id="gallery-grid">
-        <button class="b" type="button"><img src="gallery/web/7.jpg" width="1600" height="1034" alt="At the NACOS National 2026 convention" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/8.jpg" width="1280" height="1600" alt="Speaking as a special guest" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/13.jpg" width="1280" height="1600" alt="Answering questions on a workshop panel" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/6.jpg" width="1600" height="1200" alt="Group photo at a developer event" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/12.jpg" width="1600" height="1067" alt="On a panel at a media and public relations workshop" loading="lazy"></button>
-        <button class="t" type="button"><img src="gallery/web/11.jpg" width="1280" height="1600" alt="Addressing attendees as a special guest" loading="lazy"></button>
-        <button type="button"><img src="gallery/web/1.jpg" width="1600" height="1067" alt="Students at the NACOS convention" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/3.jpg" width="1080" height="720" alt="Speaking at a GDG on Campus event, University of Uyo" loading="lazy"></button>
-        <button type="button"><img src="gallery/web/5.jpg" width="1600" height="1200" alt="A conversation with fellow builders" loading="lazy"></button>
-        <button class="w" type="button"><img src="gallery/web/9.jpg" width="1600" height="1121" alt="In the audience at a student event" loading="lazy"></button>
-      </div>
-    </section>
-  </div>
-  </div>
-
-  <!-- ================= SHARED CONTACT ================= -->
-  <div class="wrap">
-    <section class="contact" id="contact">
-      <div>
-        <h2 data-for="mobile">Have an app to build? Let's talk.</h2>
-        <h2 data-for="community" hidden>Planning an event or a partnership? Let's talk.</h2>
-        <p class="open" data-for="mobile">Open to full-time, part-time and contract roles, remote, hybrid or on-site.</p>
-        <p class="open" data-for="community" hidden>Open to speaking, workshops, judging and community partnerships.</p>
-      </div>
-      <div class="contact-actions">
-        <button class="email" id="copyEmail" type="button" title="Copy email address">gideonjones63@gmail.com</button>
-        <div class="links" style="margin-top:4px">
-          <a class="chip" href="mailto:gideonjones63@gmail.com">Send an email</a>
-          <a class="chip" href="https://x.com/gideonjones_" target="_blank" rel="noopener">Message on X <svg class="ext"><use href="#ext"/></svg></a>
+    <!-- ===== contact ===== -->
+    <div class="contact rv" id="contact">
+      <div class="pic"><img src="brand/avatar-640.jpg" alt="Halftone portrait of Gideon Jones" width="220" height="220" loading="lazy"></div>
+      <div class="txt">
+        <h3>Have an app to build, or an event to run?</h3>
+        <p>Open to full-time, contract and freelance mobile roles, remote or on-site, and to speaking, workshops and community partnerships.</p>
+        <span class="status" style="animation:none"><i></i>open to full-time, contract &amp; freelance</span>
+        <div class="badges">
+          <button class="badge" id="copyEmail" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5zm2.3-.5 7.7 6 7.7-6zM20 6.6l-7.4 5.8a1 1 0 0 1-1.2 0L4 6.6v11.9c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5z"/></svg>Email</button>
+          <a class="badge" href="https://x.com/gideonjones_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3zm-1.2 18h1.7L7.4 3.9H5.6z"/></svg>X</a>
+          <a class="badge" href="https://wa.me/2348052187724" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+          <a class="badge" href="https://github.com/Gideonjon" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a>
         </div>
       </div>
-    </section>
-    <footer>
-      <span>© <span id="yr">2026</span> Gideon Jeremiah Jones</span>
-      <a href="#top">Back to top</a>
-    </footer>
+    </div>
+    <footer><span>© <span id="yr">2026</span> Gideon Jeremiah Jones</span><span class="mono">gideonjones.cv</span><a href="#top">Back to top</a></footer>
   </div>
 </main>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <button class="icon-btn close" id="lbClose" type="button" aria-label="Close photo">✕</button>
-  <button class="icon-btn nav prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
-  <img id="lbImg" alt="">
-  <p id="lbCap"></p>
-  <button class="icon-btn nav next" id="lbNext" type="button" aria-label="Next photo">›</button>
+  <button class="x close" id="lbClose" type="button" aria-label="Close photo">✕</button>
+  <button class="x prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <img id="lbImg" alt=""><p id="lbCap"></p>
+  <button class="x next" id="lbNext" type="button" aria-label="Next photo">›</button>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
-  var root=document.documentElement, body=document.body;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  /* theme */
-  try{var t=localStorage.getItem('gj-theme');if(t)root.setAttribute('data-theme',t);}catch(e){}
-  document.getElementById('themeBtn').addEventListener('click',function(){
-    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-    var next=cur==='dark'?'light':'dark';root.setAttribute('data-theme',next);
-    try{localStorage.setItem('gj-theme',next);}catch(e){}
-  });
-
-  /* view switch: mobile developer / community builder */
-  var tabs=[].slice.call(document.querySelectorAll('.view-tab'));
-  var mini=document.getElementById('miniSwitch');
-  function setView(v,opts){
-    opts=opts||{};
-    if(v!=='mobile'&&v!=='community')v='mobile';
-    body.setAttribute('data-view',v);
-    tabs.forEach(function(t){var on=t.dataset.view===v;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
-    ['mobile','community'].forEach(function(k){
-      var p=document.getElementById('panel-'+k);p.hidden=k!==v;
-      if(k===v){p.classList.remove('panel');void p.offsetWidth;p.classList.add('panel');}
-    });
-    document.querySelectorAll('[data-for]').forEach(function(el){el.hidden=el.dataset.for!==v;});
-    mini.textContent=v==='mobile'?'See community work':'See mobile work';
-    document.title=v==='mobile'?'Gideon Jones | Mobile Engineer & Community Builder':'Gideon Jones | Community Builder, NACOS National & GDG on Campus';
-    if(opts.push!==false){
-      var u=new URL(location.href);
-      if(v==='community')u.searchParams.set('view','community');else u.searchParams.delete('view');
-      history.replaceState(null,'',u.pathname+u.search+u.hash);
+  /* ===== hero: ripple field + halftone portrait that forms on load and reacts to the cursor ===== */
+  var PORTRAIT='00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000765555560000000000000000000000000000000000000000000000000000054322222222240000000000000000000000000000000000000000000000000743222332222222340000000000000000000000000000000000000000000007543233447aceehhf944000000000000000000000000000000000000000000074333348fjlnnnnnnljie0000000000000000000000000000000000000000009444334cknooppqqpoomljg00000000000000000000000000000000000000000544533ahnoopqrsssqponlje0000000000000000000000000000000000000007433335chnopqrstttsrqpnkh0000000000000000000000000000000000000084342346ekopqqrttutsrrrplie000000000000000000000000000000000000074433347ehnqrstuuutsqrtrnkh00000000000000000000000000000000000005333248agjprstuvvtssppsspllg0000000000000000000000000000000000004423348bhmoqqstuqrnjmorrponh0000000000000000000000000000000000092233336einooprpqqrpnloqrppna3000000000000000000000000000000000084323236dlnopqrpsutrpooqqooj95000000000000000000000000000000000081222337dinoppqqrsspkjmnonkcgd0000000000000000000000000000000000821332469hmnopqppnlm77jnrshbfc0000000000000000000000000000000000c21123559fmooprrnjpwdhouvumj770000000000000000000000000000000000023ffadcbcloppsvvutrllqsstsoff000000000000000000000000000000000003egkppjfflopqtvwwwusqsuvwvrg0000000000000000000000000000000000005mpukonjhkmoqtuvwwutttwwwvun0000000000000000000000000000000000007npnhmrpjjlopstvwxvuutuutuvsh000000000000000000000000000000000000hnqtpvrliklnqstvwwvtrtsuutsj000000000000000000000000000000000000blpuprqljkkknprstuutsrmfcegc0000000000000000000000000000000000000blprrpljjjkmnopprstuumlle6f000000000000000000000000000000000000067fhhjjijjkmmnnoqtuvvtldg98000000000000000000000000000000000000097d9dhiijjjmnnmnqtvtokloqmc000000000000000000000000000000000000008giljhghijkmmmmortmgjmlhfd70000000000000000000000000000000000000aghllhfghijlllkmooicelsrh890000000000000000000000000000000000000dghklhedefhjkkkknmjlolmkga00000000000000000000000000000000000000eghjlhd9acfhjkkkllnptuvvun000000000000000000000000000000000000000ghilkg967adhjjkjijkjoswwvuus000000000000000000000000000000000000ghjlmlf6349dgijkihhgixxyyyyxs00000000000000000000000000000000000ghilmnke6336bfilmoolsxxyyyyyw0000000000000000000000000000000000ghhijmnmje74469eknpqpvxxyyyyyxr000000000000000000000000000000000iihijlnnmid75568bhhjlvxyyyyyyxs00000000000000000000000000000000dfihiklnonlic42331456etvvwvvvvup00000000000000000000000000000000eedhikmnoonkic21111218rtuvvvvvup000000000000000000000000000000ifedechklnoonligc4114438tvwxyyyyyw000000000000000000000000000fhhdeccefdgkmnonlhfe933400ivwxyyyyyxv0000000000000000000000000edddceeeedfkgejmnmkigea333000uwxxxyyxxv00000000000000000000000ijigedceeeeddhmhdfikihgd8433000svwxxxxxxu0000000000000000000000klkhgfcbefeedddhmgcbdgggc7430000pvwwxxxwws000000000000000000000mkgffecdbdffeddeefmfb99cd95310000krtuuvutsl00000000000000000000omkheedeedcffeedddfimeb975474156000ffjnpmie00000000000000000000nifecccefeebdffgeeeeehkeda66765489000dmqurmf0000000000000000000mjhgedddbefecdefggeeeeehhdeda6fe75aa00dlrvusl000000000000000000igfffeffecbefddeeeffeeefehfddebaf967bcalxzzzzt000000000000000000ggfeffeffebbfedeeeefeeeeefjedeaafa878bekxzzzzt000000000000000000ggfeegfefed9egdedeeefeeeeeejdcd9ega69abhxzzzzt000000000000000000ffffeefgeeeacfedeedeeeeeeeefhcdbcka79abdwzzzzw000000000000000000fedeffeggdec9efeddddeeeeeeedgeccaic98abcvyzzzx000000000000000000eedaefffhgcd8deeddeddeeedeeedhdcadha89bctyzzzy000000000000000000eeedaffefhed9bdecdeddeedeeeeeegccbjd99bcryywutsn0000000000000000eeeebefefghdbaddbdeddeeeeeeeedfecahd8b9grtuuvuuq0000000000000000eeeeebgeegifc9eebdeddeeeddeeeddfcahk8bdrustssrrje000000000000000eeeeebffefhhc8eebdedddeeddeeddddeaehaamrstvunldki000000000000000', N=64;
+  var cv=document.getElementById('dots'),ctx=cv.getContext('2d'),hero=cv.parentNode;
+  var W,H,dpr,step,cells=[],t0=performance.now(),mouse={x:-9999,y:-9999},running=true;
+  function layout(){
+    dpr=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    var mobile=W<960;
+    var size=mobile?Math.min(W*1.05,560):Math.min(H*1.0,W*.52);   // portrait square
+    step=size/N;
+    var ox=mobile?(W-size)/2:W-size-Math.max(0,(W-1180)/2)+step*2, oy=mobile?8:H-size;
+    cells=[];
+    // background ripple grid (README header pattern)
+    for(var y=step/2;y<H;y+=step)for(var x=step/2;x<W;x+=step){
+      var i=Math.floor((x-ox)/step),j=Math.floor((y-oy)/step),lvl=0;
+      if(i>=0&&i<N&&j>=0&&j<N)lvl=parseInt(PORTRAIT[j*N+i],36)||0;
+      cells.push(x,y,lvl);
     }
+    cells.ox=ox+size/2;cells.oy=oy+size*.42;
   }
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){setView(t.dataset.view);});
-    t.addEventListener('keydown',function(e){
-      if(['ArrowDown','ArrowUp','ArrowLeft','ArrowRight'].indexOf(e.key)<0)return;
-      e.preventDefault();var n=tabs[(i+1)%tabs.length];n.focus();setView(n.dataset.view);
-    });
-  });
-  mini.addEventListener('click',function(){
-    setView(body.getAttribute('data-view')==='mobile'?'community':'mobile');
-    document.getElementById('content').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
-  });
-  var q=new URLSearchParams(location.search).get('view');
-  setView(q||(location.hash==='#gallery'||location.hash==='#roles'||location.hash==='#events'?'community':'mobile'),{push:false});
+  var centres=[[.82,.3,.075],[.95,.78,.06],[.72,.08,.05]];
+  function draw(now){
+    var t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
+    var maxR=step*.48, reveal=reduce?1e9:t*900;   // px/s the portrait ripples in from the face
+    for(var k=0;k<cells.length;k+=3){
+      var x=cells[k],y=cells[k+1],lvl=cells[k+2];
+      var dm=Math.hypot(x-mouse.x,y-mouse.y),bump=dm<140?(1-dm/140):0;
+      if(lvl){
+        var d=Math.hypot(x-cells.ox,y-cells.oy),a=Math.max(0,Math.min(1,(reveal-d)/160));
+        if(a<=0)continue;
+        var r=Math.max(.9,maxR*(lvl/35))*a*(1+bump*.6);
+        ctx.fillStyle=bump>0.02?'rgb('+(230-bump*167|0)+','+(237-bump*52|0)+','+(243-bump*163|0)+')':'#e6edf3';
+        ctx.beginPath();ctx.arc(x,y,r,0,6.2832);ctx.fill();
+      }else{
+        var fx=x/W, v=0;
+        for(var c=0;c<3;c++)v+=Math.sin(Math.hypot(x-centres[c][0]*W,y-centres[c][1]*H)*centres[c][2]*(10/step)-(reduce?0:t*1.4));
+        v/=3;var fade=W<960?1:Math.max(0,Math.min(1,(fx-.42)/.3));
+        var rb=((v+1)/2*maxR*.55)*fade+bump*maxR*.5;
+        if(rb<.5)continue;
+        ctx.fillStyle=bump>.05?'rgba(63,185,80,'+(.25+bump*.6)+')':'#30363d';
+        ctx.beginPath();ctx.arc(x,y,rb,0,6.2832);ctx.fill();
+      }
+    }
+    if(!reduce&&running)requestAnimationFrame(draw);
+  }
+  layout();requestAnimationFrame(draw);
+  addEventListener('resize',function(){layout();if(reduce)draw(performance.now());});
+  hero.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
+  hero.addEventListener('pointerleave',function(){mouse.x=mouse.y=-9999;});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!running&&!reduce){running=true;requestAnimationFrame(draw);}running=v;}).observe(hero);
 
-  /* bar border + compact switch once the hero scrolls away */
-  var bar=document.getElementById('bar'),hero=document.querySelector('.views');
+  /* ===== project cards: loading bar, skeleton, then the screenshot fades in (like the README cards) ===== */
+  function mshots(site){return 'https://s.wordpress.com/mshots/v1/'+encodeURIComponent(site)+'?w=1280&h=800&vpw=1280&vph=800';}
+  function loadCard(box){
+    if(box.dataset.started)return;box.dataset.started='1';box.classList.add('loading');
+    var list=[];if(box.dataset.local)list.push({src:box.dataset.local});
+    if(box.dataset.site)list.push({src:mshots(box.dataset.site),live:true});
+    if(box.dataset.og)list.push({src:box.dataset.og});
+    var img=new Image(),i=0,tries=0,start=performance.now();img.alt='';img.decoding='async';
+    function attempt(){var c=list[i];img.src=c.src+(c.live&&tries?'&r='+tries:'');}
+    function next(){if(i>=list.length){box.classList.add('failed');return;}tries=0;attempt();}
+    img.onload=function(){
+      var c=list[i];
+      if(c.live&&img.naturalWidth<=400&&img.naturalHeight<=300){if(++tries<=6)return setTimeout(attempt,2500+tries*1200);i++;return next();}
+      var wait=Math.max(0,1100-(performance.now()-start));   // let the loading bar play, like the README
+      setTimeout(function(){box.appendChild(img);
+        var pan=Math.max(0,img.naturalHeight/img.naturalWidth*box.clientWidth-box.clientHeight);box.style.setProperty('--pan',Math.min(pan,240)+'px');
+        requestAnimationFrame(function(){box.classList.add('ready');});},reduce?0:wait);
+    };
+    img.onerror=function(){i++;next();};next();
+  }
+  var boxes=[].slice.call(document.querySelectorAll('.c-shot'));
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){bar.classList.toggle('scrolled',!es[0].isIntersecting);}).observe(hero);
-  }
+    var bo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loadCard(e.target);bo.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
+    boxes.forEach(function(b){bo.observe(b);});
+  }else boxes.forEach(loadCard);
+  (window.requestIdleCallback||function(f){setTimeout(f,2000)})(function(){boxes.forEach(function(b){if(b.dataset.site)new Image().src=mshots(b.dataset.site);});});
 
-  /* gallery lightbox */
-  var items=[].slice.call(document.querySelectorAll('#gallery-grid button'));
-  var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap'),idx=0,lastFocus;
-  function show(i){idx=(i+items.length)%items.length;var im=items[idx].querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=im.alt;}
-  function open(i){lastFocus=document.activeElement;show(i);lb.classList.add('open');document.getElementById('lbClose').focus();}
+  /* ===== reveal + nav + timeline ===== */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window&&!reduce){
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+      var sib=[].slice.call(e.target.parentNode.children).filter(function(n){return n.classList.contains('rv')&&!n.classList.contains('in');});
+      e.target.style.transitionDelay=Math.min(sib.indexOf(e.target),3)*90+'ms';e.target.classList.add('in');ro.unobserve(e.target);});},{threshold:.1});
+    rv.forEach(function(el){ro.observe(el);});
+  }else rv.forEach(function(el){el.classList.add('in');});
+  var bar=document.getElementById('bar'),tl=document.getElementById('timeline'),fill=document.getElementById('tlFill'),jobs=[].slice.call(tl.querySelectorAll('.job'));
+  function onScroll(){bar.classList.toggle('scrolled',scrollY>8);var r=tl.getBoundingClientRect(),mid=innerHeight*.62;
+    fill.style.height=Math.max(0,Math.min(r.height-16,mid-r.top))+'px';jobs.forEach(function(j){j.classList.toggle('in',j.getBoundingClientRect().top<mid);});}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* ===== photo viewer ===== */
+  var items=[].slice.call(document.querySelectorAll('#strip button')),lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap'),idx=0,lastFocus;
+  function view(i){idx=(i+items.length)%items.length;var im=items[idx].querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=im.alt;}
+  function open(i){lastFocus=document.activeElement;view(i);lb.classList.add('open');document.getElementById('lbClose').focus();}
   function close(){lb.classList.remove('open');if(lastFocus)lastFocus.focus();}
-  items.forEach(function(b,i){
-    var im=b.querySelector('img');
-    im.addEventListener('error',function(){b.hidden=true;});
-    b.setAttribute('aria-label','Enlarge photo: '+im.alt);
-    b.addEventListener('click',function(){open(i);});
-  });
+  items.forEach(function(b,i){var im=b.querySelector('img');b.setAttribute('aria-label','Enlarge photo: '+im.alt);im.addEventListener('error',function(){b.hidden=true;});b.addEventListener('click',function(){open(i);});});
   document.getElementById('lbClose').addEventListener('click',close);
-  document.getElementById('lbPrev').addEventListener('click',function(e){e.stopPropagation();show(idx-1);});
-  document.getElementById('lbNext').addEventListener('click',function(e){e.stopPropagation();show(idx+1);});
+  document.getElementById('lbPrev').addEventListener('click',function(e){e.stopPropagation();view(idx-1);});
+  document.getElementById('lbNext').addEventListener('click',function(e){e.stopPropagation();view(idx+1);});
   lb.addEventListener('click',function(e){if(e.target===lb)close();});
-  document.addEventListener('keydown',function(e){
-    if(!lb.classList.contains('open'))return;
-    if(e.key==='Escape')close();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1);
-  });
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')view(idx+1);if(e.key==='ArrowLeft')view(idx-1);});
 
-  /* copy email */
+  /* ===== copy email ===== */
   var toast=document.getElementById('toast'),tm;
-  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('show');},1800);}
-  document.getElementById('copyEmail').addEventListener('click',function(){
-    var e='gideonjones63@gmail.com';
-    if(navigator.clipboard){navigator.clipboard.writeText(e).then(function(){say('Email copied');},function(){say(e);});}else say(e);
-  });
+  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('show');},2000);}
+  document.getElementById('copyEmail').addEventListener('click',function(){var e='gideonjones63@gmail.com';
+    if(navigator.clipboard)navigator.clipboard.writeText(e).then(function(){say('Email copied: '+e);},function(){location.href='mailto:'+e;});else location.href='mailto:'+e;});
 })();
 </script>
 </body>
