@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to add a Pay button to your website with Payaza | Gideon Jones</title>
+<meta name="description" content="Add Payaza’s ready-made checkout to a web page, test approved and declined cards, and confirm payments safely.">
+<meta name="author" content="Gideon Jeremiah Jones">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://gideonjones.cv/blog/accept-payments-payaza.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gideon Jones">
+<meta property="og:url" content="https://gideonjones.cv/blog/accept-payments-payaza.html">
+<meta property="og:title" content="How to add a Pay button to your website with Payaza">
+<meta property="og:description" content="Add Payaza’s ready-made checkout to a web page, test approved and declined cards, and confirm payments safely.">
+<meta property="og:image" content="https://gideonjones.cv/blog/img/payaza-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@gideonjones_">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0d1117">
+<link rel="stylesheet" href="blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to add a Pay button to your website with Payaza", "description": "Add Payaza’s ready-made checkout to a web page, test approved and declined cards, and confirm payments safely.", "image": "https://gideonjones.cv/blog/img/payaza-cover.jpg", "datePublished": "2026-12-28", "author": {"@type": "Person", "name": "Gideon Jones", "url": "https://gideonjones.cv/"}, "mainEntityOfPage": "https://gideonjones.cv/blog/accept-payments-payaza.html"}</script>
+</head>
+<body style="--accent:#5cff5c;--on:#2a0142">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="../index.html"><img src="../brand/avatar-256.jpg" alt="" width="32" height="32">Gideon Jones</a>
+  <nav aria-label="Main"><a href="index.html">Guides</a><a href="../index.html#built" class="wide">Things I’ve built</a></nav>
+  <a class="btn" href="../index.html#contact">Hire me</a>
+</div></header>
+<main id="main" class="wrap">
+  <div class="intro">
+    <a class="back" href="index.html">← All guides</a>
+    <h1>How to add a Pay button to your website with Payaza</h1>
+    <p class="lead">Add Payaza’s ready-made checkout to a web page, test approved and declined cards, and confirm payments safely.</p>
+    <p class="meta mono">Gideon Jones · 28 Dec 2026 · 4 min read</p>
+  </div>
+  <img class="cover" src="img/payaza-cover.jpg" alt="Payaza guide cover" width="1200" height="630">
+  <div class="cols">
+    <article><p>Want to accept payments on your website, but the word “integration” scares you? You don’t have to build a payment page. Payaza gives you a ready-made one.</p><h2 id="how-it-works">How it works</h2><ol class="flow n4"><li><b>Customer pays</b><span>In the Payaza popup</span></li><li><b>Payaza messages your server</b><span>This message is called a webhook</span></li><li><b>Your server checks it</b><span>The signature proves it’s real</span></li><li><b>You deliver</b><span>Paid, confirmed, done</span></li></ol><h2 id="step-1-get-your-test-key"><span class="step">Step 1</span>Get your test key</h2><ol><li>Sign up at <a href="https://business.payaza.africa" target="_blank" rel="noopener">business.payaza.africa</a>.</li><li>Switch to <b>Test Mode</b>.</li><li>Open <b>Settings</b>, then <b>Developers</b>, then <b>Generate Keys</b>.</li><li>Copy the <b>public key</b>.</li></ol><p>You can test before your business is verified.</p><div class="callout warn">The public key goes on your website. <b>The secret key stays on your server.</b> Never share it.</div><h2 id="step-2-add-the-pay-button"><span class="step">Step 2</span>Add the Pay button</h2><p>Make a file called <code>pay.html</code> and paste this in. Change the key, the amount and the customer’s details.</p><figure class="code"><figcaption><span>pay.html</span><button type="button" class="copy">Copy</button></figcaption><pre tabindex="0" aria-label="pay.html"><code><span class="cp">&lt;!DOCTYPE html&gt;</span>
+<span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">"en"</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">"UTF-8"</span> <span class="p">/&gt;</span>
+    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">"viewport"</span> <span class="na">content</span><span class="o">=</span><span class="s">"width=device-width, initial-scale=1.0"</span> <span class="p">/&gt;</span>
+    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>My first Payaza payment<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+
+    <span class="cm">&lt;!-- 1. Load Payaza --&gt;</span>
+    <span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"https://checkout-v2.payaza.africa/js/v1/bundle.js"</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+    <span class="cm">&lt;!-- 2. The button your customer clicks --&gt;</span>
+    <span class="p">&lt;</span><span class="nt">button</span> <span class="na">onclick</span><span class="o">=</span><span class="s">"pay()"</span><span class="p">&gt;</span>Pay ₦5,000<span class="p">&lt;/</span><span class="nt">button</span><span class="p">&gt;</span>
+
+    <span class="cm">&lt;!-- 3. What happens when they click it --&gt;</span>
+    <span class="p">&lt;</span><span class="nt">script</span><span class="p">&gt;</span>
+<span class="w">      </span><span class="kd">function</span><span class="w"> </span><span class="nx">pay</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">checkout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">PayazaCheckout</span><span class="p">.</span><span class="nx">setup</span><span class="p">({</span>
+<span class="w">          </span><span class="c1">// Change this to your own TEST PUBLIC key. Never put a secret key here.</span>
+<span class="w">          </span><span class="nx">merchant_key</span><span class="o">:</span><span class="w"> </span><span class="s2">"YOUR_TEST_PUBLIC_KEY"</span><span class="p">,</span>
+<span class="w">          </span><span class="nx">connection_mode</span><span class="o">:</span><span class="w"> </span><span class="s2">"Test"</span><span class="p">,</span>
+
+<span class="w">          </span><span class="nx">checkout_amount</span><span class="o">:</span><span class="w"> </span><span class="mf">5000</span><span class="p">,</span>
+<span class="w">          </span><span class="nx">currency_code</span><span class="o">:</span><span class="w"> </span><span class="s2">"NGN"</span><span class="p">,</span>
+
+<span class="w">          </span><span class="nx">email_address</span><span class="o">:</span><span class="w"> </span><span class="s2">"ada@example.com"</span><span class="p">,</span>
+<span class="w">          </span><span class="nx">first_name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ada"</span><span class="p">,</span>
+<span class="w">          </span><span class="nx">last_name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Obi"</span><span class="p">,</span>
+<span class="w">          </span><span class="nx">phone_number</span><span class="o">:</span><span class="w"> </span><span class="s2">"+2348012345678"</span><span class="p">,</span>
+
+<span class="w">          </span><span class="c1">// Must be different for every payment.</span>
+<span class="w">          </span><span class="nx">transaction_reference</span><span class="o">:</span><span class="w"> </span><span class="s2">"ORDER-"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">Date</span><span class="p">.</span><span class="nx">now</span><span class="p">(),</span>
+<span class="w">        </span><span class="p">});</span>
+
+<span class="w">        </span><span class="c1">// Shows the result in the browser console. This is not proof of payment:</span>
+<span class="w">        </span><span class="c1">// confirm it on your server before you deliver anything.</span>
+<span class="w">        </span><span class="nx">checkout</span><span class="p">.</span><span class="nx">setCallback</span><span class="p">((</span><span class="nx">result</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">result</span><span class="p">));</span>
+
+<span class="w">        </span><span class="nx">checkout</span><span class="p">.</span><span class="nx">showPopup</span><span class="p">();</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span></code></pre></figure><h2 id="step-3-test-it-with-fake-money"><span class="step">Step 3</span>Test it with fake money</h2><p>Open <code>pay.html</code>, click the button and pay with a card from <a href="https://docs.payaza.africa/guides/testcards" target="_blank" rel="noopener">Payaza’s test cards page</a>. Use CVV <code>100</code>. The expiry date you type decides what happens:</p><div class="tw"><table><thead><tr><th>Expiry date</th><th>Result</th></tr></thead><tbody><tr><td><code>01/39</code></td><td>Approved</td></tr><tr><td><code>05/39</code></td><td>Declined</td></tr><tr><td><code>04/27</code></td><td>Expired card</td></tr><tr><td><code>08/28</code></td><td>Timed out</td></tr></tbody></table></div><p>Test both approved and declined. Your customers will meet both.</p><h2 id="step-4-confirm-the-payment-on-your-server"><span class="step">Step 4</span>Confirm the payment on your server</h2><p>Don’t trust the “successful” message alone. It shows in the browser, and anyone can fake that. Payaza also sends a message straight to your server:</p><figure class="code"><figcaption><span>webhook.mjs</span><button type="button" class="copy">Copy</button></figcaption><pre tabindex="0" aria-label="webhook.mjs"><code><span class="c1">// Payaza calls this after a customer pays. Runs on your server.</span>
+<span class="k">import</span><span class="w"> </span><span class="nx">crypto</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"node:crypto"</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nx">http</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"node:http"</span><span class="p">;</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">seen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Set</span><span class="p">();</span><span class="w"> </span><span class="c1">// Use your database in a real app.</span>
+
+<span class="nx">http</span>
+<span class="w">  </span><span class="p">.</span><span class="nx">createServer</span><span class="p">(</span><span class="k">async</span><span class="w"> </span><span class="p">(</span><span class="nx">req</span><span class="p">,</span><span class="w"> </span><span class="nx">res</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">chunks</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[];</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="p">(</span><span class="kd">const</span><span class="w"> </span><span class="nx">chunk</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="nx">req</span><span class="p">)</span><span class="w"> </span><span class="nx">chunks</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="nx">chunk</span><span class="p">);</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">rawBody</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">Buffer</span><span class="p">.</span><span class="nx">concat</span><span class="p">(</span><span class="nx">chunks</span><span class="p">);</span>
+
+<span class="w">    </span><span class="c1">// Is this really from Payaza?</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">expected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">crypto</span>
+<span class="w">      </span><span class="p">.</span><span class="nx">createHmac</span><span class="p">(</span><span class="s2">"sha512"</span><span class="p">,</span><span class="w"> </span><span class="nx">process</span><span class="p">.</span><span class="nx">env</span><span class="p">.</span><span class="nx">PAYAZA_SECRET_KEY</span><span class="p">)</span>
+<span class="w">      </span><span class="p">.</span><span class="nx">update</span><span class="p">(</span><span class="nx">rawBody</span><span class="p">)</span>
+<span class="w">      </span><span class="p">.</span><span class="nx">digest</span><span class="p">(</span><span class="s2">"base64"</span><span class="p">);</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">Buffer</span><span class="p">.</span><span class="kr">from</span><span class="p">(</span><span class="nx">expected</span><span class="p">);</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">Buffer</span><span class="p">.</span><span class="kr">from</span><span class="p">(</span><span class="nx">req</span><span class="p">.</span><span class="nx">headers</span><span class="p">[</span><span class="s2">"x-payaza-signature"</span><span class="p">]</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="s2">""</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">a</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="nx">b</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="nx">crypto</span><span class="p">.</span><span class="nx">timingSafeEqual</span><span class="p">(</span><span class="nx">a</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="k">return</span><span class="w"> </span><span class="nx">res</span><span class="p">.</span><span class="nx">writeHead</span><span class="p">(</span><span class="mf">401</span><span class="p">).</span><span class="nx">end</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">payment</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">parse</span><span class="p">(</span><span class="nx">rawBody</span><span class="p">);</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">reference</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">payment</span><span class="p">.</span><span class="nx">transaction_reference</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">payment</span><span class="p">.</span><span class="nx">status</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">"Completed"</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="nx">seen</span><span class="p">.</span><span class="nx">has</span><span class="p">(</span><span class="nx">reference</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nx">seen</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="nx">reference</span><span class="p">);</span>
+<span class="w">      </span><span class="c1">// Before you deliver, check that amount_received matches your price.</span>
+<span class="w">      </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Paid:"</span><span class="p">,</span><span class="w"> </span><span class="nx">reference</span><span class="p">,</span><span class="w"> </span><span class="nx">payment</span><span class="p">.</span><span class="nx">amount_received</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nx">res</span><span class="p">.</span><span class="nx">writeHead</span><span class="p">(</span><span class="mf">200</span><span class="p">).</span><span class="nx">end</span><span class="p">();</span>
+<span class="w">  </span><span class="p">})</span>
+<span class="w">  </span><span class="p">.</span><span class="nx">listen</span><span class="p">(</span><span class="nx">process</span><span class="p">.</span><span class="nx">env</span><span class="p">.</span><span class="nx">PORT</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="mf">3000</span><span class="p">);</span></code></pre></figure><figure class="code"><figcaption><span>Terminal</span><button type="button" class="copy">Copy</button></figcaption><pre tabindex="0" aria-label="Terminal"><code><span class="nv">PAYAZA_SECRET_KEY</span><span class="o">=</span>your_test_secret_key<span class="w"> </span>node<span class="w"> </span>webhook.mjs</code></pre></figure><p>Put this on a server with an HTTPS address, then add the address in your Payaza dashboard.</p><div class="callout tip">The field names here come from the example in Payaza’s webhook guide. Log your first test webhook and check that yours has the same ones.</div><h2 id="before-you-go-live">Before you go live</h2><ul class="check"><li>Get your business verified. Payaza calls this KYB</li><li>Swap in your live public key</li><li>Change <code>"Test"</code> to <code>"Live"</code>. The key and the mode must match</li><li>Add your live webhook address</li><li>Make one small real payment yourself</li></ul>
+      <p class="fine">This is a community guide, not an official Payaza page. Check the <a href="https://docs.payaza.africa" target="_blank" rel="noopener">Payaza docs</a> for the latest details.</p>
+    </article>
+    <aside><nav aria-label="On this page"><b>On this page</b><a href="#how-it-works">How it works</a><a href="#step-1-get-your-test-key">Step 1: Get your test key</a><a href="#step-2-add-the-pay-button">Step 2: Add the Pay button</a><a href="#step-3-test-it-with-fake-money">Step 3: Test it with fake money</a><a href="#step-4-confirm-the-payment-on-your-server">Step 4: Confirm the payment on your server</a><a href="#before-you-go-live">Before you go live</a></nav></aside>
+  </div>
+  <section class="slides"><h2>The guide in pictures</h2><p>Swipe through, or tap one to enlarge it. <a class="x" href="https://x.com/gideonjones_/status/2137508826924421259" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> See the thread on X</a></p><div class="strip"><button type="button" aria-label="Enlarge slide 1"><img src="img/payaza-1.webp" alt="Payaza guide, slide 1" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 2"><img src="img/payaza-2.webp" alt="Payaza guide, slide 2" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 3"><img src="img/payaza-3.webp" alt="Payaza guide, slide 3" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 4"><img src="img/payaza-4.webp" alt="Payaza guide, slide 4" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 5"><img src="img/payaza-5.webp" alt="Payaza guide, slide 5" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 6"><img src="img/payaza-6.webp" alt="Payaza guide, slide 6" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 7"><img src="img/payaza-7.webp" alt="Payaza guide, slide 7" loading="lazy" width="1080" height="1350"></button><button type="button" aria-label="Enlarge slide 8"><img src="img/payaza-8.webp" alt="Payaza guide, slide 8" loading="lazy" width="1080" height="1350"></button></div></section>
+  <section class="more"><h2>More guides</h2><div class="posts three"><a class="post" href="accept-payments-belemapay.html">
+  <img src="img/belemapay-cover.jpg" alt="" width="1200" height="630" loading="lazy">
+  <div><span class="mono">BelemaPay · 7 min read</span><h3>How to accept payments in Nigeria with BelemaPay</h3><p>Send customers to a ready-made checkout, check every payment before you deliver, and handle webhooks safely.</p><span class="tags"><i>Node.js</i><i>Checkout</i><i>Webhooks</i></span></div>
+</a><a class="post" href="accept-crypto-payments-coincircuit.html">
+  <img src="img/coincircuit-cover.jpg" alt="" width="1200" height="630" loading="lazy">
+  <div><span class="mono">CoinCircuit · 6 min read</span><h3>How to accept crypto payments with CoinCircuit</h3><p>Create a payment, open the checkout and confirm it with a webhook. Customers can pay with USDT, BTC and more.</p><span class="tags"><i>Node.js</i><i>Crypto</i><i>Webhooks</i></span></div>
+</a><a class="post" href="build-fintech-app-bmoni.html">
+  <img src="img/bmoni-cover.jpg" alt="" width="1200" height="630" loading="lazy">
+  <div><span class="mono">BMONI · 10 min read</span><h3>How to build a fintech app with BMONI Embedded</h3><p>Give your users wallets, local bank accounts and transfers inside your own app, using Flutter and Node.js.</p><span class="tags"><i>Flutter</i><i>Node.js</i><i>Wallets</i></span></div>
+</a></div></section>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Slide viewer"><button type="button" class="x" data-a="close" aria-label="Close">✕</button><button type="button" class="p" data-a="prev" aria-label="Previous">‹</button><img alt=""><button type="button" class="n" data-a="next" aria-label="Next">›</button></div>
+<footer class="wrap foot"><span>© 2026 Gideon Jeremiah Jones</span><a href="../index.html">gideonjones.cv</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="blog.js"></script>
+</body>
+</html>
